@@ -142,7 +142,7 @@ _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. �
 
 #### Methodology
 
-This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity: where there is more artificial light, there is generally more commercial activity.
+This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity: where there is more artificial light, there is generally more commercial activity. VIIRS observations are made fairly late at night, as its satellites cross the equator at around 1:30 local time; thus, the observed lights are typically street lights and nights which are left lit all night long. The correlation of nighttime light and economic activity is strongest for urban areas; it is less relevant in agricultural areas and areas with very low population density.
 
 ### Bullet notes
 - Emphasize that this is a proxy
@@ -152,7 +152,7 @@ This map measures the total emissions of nighttime lights from the monthly avera
 - There are other interpretations of nighttime lights: why would a place be lit at night? It could be lit because it is a shopping district that people visit at night, but it could also be becaue there are lots of security lights (which I believe is actually why it's associated with economic activity). Security lights could mean a wealthier residential neighborhood or a train yard
 - I don't believe there is any additional calculation done to the nighttime lights to narrow them to economic activity
 - Maybe an exercise would be to talk through what nighttime lights could actually be showing
-- What time does VIIRS pass over Bangladesh?
+- What time does VIIRS pass over Bangladesh? Is it 1:30ish globally?
 
 ##### From data source
 
@@ -259,6 +259,9 @@ Separate from population density, built-up density can indicate where more inter
 #### Methodology
 
 Land cover refers to the ground surface cover, including vegetation, urban infrastructure, water, and bare soil, among other classifications. Identifying land cover type helps to understand land utilization and inform planning policies and programs.
+
+### Bullet notes
+- Maybe acknowledge that the source of this is different from WSF so the built-up areas might slightly differ
 
 ##### From data source
 
@@ -379,9 +382,18 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 #### Methodology
 
-Solar electricity offers a unique opportunity to achieve long-term energy sustainability goals. Photovoltaics (PV) is the most widely applied and versatile technology for solar power. The availability of solar energy depends on site conditions. This map displays an indicative estimate of annual specific yield, that is, how much energy a hypothetical PV system would produce for per unit of capacity, in a given year (kWh/kWp). Values above 1,640  are considered excellent availability, while values between 1280 and 1640 are moderate.
+Solar electricity offers a unique opportunity to achieve long-term energy sustainability goals. Photovoltaics (PV) is the most widely applied and versatile technology for solar power. The availability of solar energy depends on site conditions. This map displays an indicative estimate of daily specific yield, that is, how much energy a hypothetical PV system would produce for per unit of capacity (kWh/kWp). Values above 4.5  are considered excellent availability, while values between 3.5 and 4.5 are moderate.
 
+Map data obtained from the “Global Solar Atlas 2.0, a free, web-based application is developed and operated by the company Solargis s.r.o. on behalf of the World Bank Group, utilizing Solargis data, with funding provided by the Energy Sector Management Assistance Program (ESMAP). For additional information: https://globalsolaratlas.info
 The [Global Solar Atlas](https://globalsolaratlas.info) uses generalized theoretical settings for a quick assessment of PV power potential for a selected site. An optimum tilt angle of PV modules and 100% availability (no shutdowns due to failure) are assumed.
+
+### Bullet notes
+- Verify years
+- For interpretation: typically the differences within a city don't differ by very much. There are many reasons to factor into PV siting which are not included in this chart (such as?). The places with more availabiltiy in a city might have 4.5 kWh/kWp daily and the places with less have 4.3 kWh/kWp and it might make sense to site solar panels in the latter for other reasons
+- All of this is to say, typically you're not making location choices based on this map
+- We need to also include method for the graph:
+  - Solar availability differs by time of year, as there is more and less cloud cover in different months
+  - Typically solar energy is more sustainable when the solar availability is more similar year round (a ratio of high:low below 2:1 is good) as it means that most of the capacity can be used most months
 
 ##### From data source
 
@@ -408,9 +420,20 @@ _Data obtained from the “Global Solar Atlas 2.0, a free, web-based application
 
 The concentration of particulate matter (PM) is a key indicator of air quality since it is the most common air pollutant affecting short and long-term health. This map displays the average annual concentration (µg per m3) of ground-level fine particulate matter of 2.5 micrometers or smaller (PM2.5). 
 
-PM2.5 particles are of greater concern than PM10 particles because their small size allows them to travel deeper into the cardiopulmonary system. According to the WHO and the United States EPA standards, PM2.5 concentrations should not exceed between 5 µg/m3 or 12 µg/m3, respectively. Higher concentrations of particulate matter may also reduce the availability of solar energy.
+PM2.5 particles are of greater concern than PM10 particles because their small size allows them to travel deeper into the cardiopulmonary system. According to the WHO and the United States EPA standards, PM2.5 concentrations should not exceed between 5 µg/m^3^ or 12 µg/m^3^, respectively. Higher concentrations of particulate matter may also reduce the availability of solar energy.
 
 PM2.5 Grids are derived using annual data from 1998-2019 represent near-surface concentrations.
+
+### Bullet notes
+- Is this really 1998 to 2019?
+- Maybe acknowledge other size particulate matter
+- Name types of things that are and are not 2.5 µm or smaller (does this include exhaust, wildfire smoke, etc.)
+- Define PM10 – is this 2.5–10 µm particles?
+- Maybe also note that while the WHO standard is 5 µg/m^3^ many cities have much much higher. But we also don't want places to feel like they don't need to do anything if there at ~20 µg.m^3^
+- Acknowledge seasonality? Is this an average of all months?
+- What can be done about this?
+- What kinds of places have higher and lower? Typically coastal has lower because of wind. Do valleys have worse?
+- How does this relate to LST?
 
 ##### From data source
 
@@ -435,7 +458,12 @@ _Center For International Earth Science Information Network-CIESIN-Columbia Univ
 
 Temperatures in an area are affected by many factors, such as land cover, elevation, slope, and proximity to water. Higher temperatures can generate or exacerbate negative effects related to health, social equity, and economic productivity. Typically, cities demonstrate higher temperatures than vegetated areas: construction materials, such as concrete, absorb more solar radiation; less vegetation results in less evapotranspiration; and more vehicle usage and mechanical cooling generate more heat.
 
-This map shows average surface temperatures from June through September, 2017–2021, at a 30-meter resolution. Note that it measures surface temperature rather than ambient temperature, which can differ by several degrees. Surface temperature is primarily useful for identifying hotter and cooler areas within a specific geography.
+This map shows average surface temperatures from June through September, 2014–2023, at a 30-meter resolution. Note that it measures surface temperature rather than ambient temperature, which can differ by several degrees. Surface temperature is primarily useful for identifying hotter and cooler areas within a specific geography.
+
+### Bullet notes
+- Verify years, verify months
+- How this differs from air temp (it's in the write up above but maybe expand on)
+- We often use this to write about urban heat island effect, but apparently that needs to be measured at night (because the urban heat island effect is about nighttime heat retention). So, when is this measured? and acknowledge that it's only partially useful for discussing urban heat islands
 
 ##### From data source
 
@@ -458,8 +486,7 @@ _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 La
 
 #### Methodology
 
-This map displays the Normalized Difference Vegetation Index, which ranges between -1 and 1, with higher numbers indicating a higher density of green vegetation. Values of less than 0.1 typically indicate water, rock, and otherwise barren land; values of 0.1 to 0.5 are associated with sparse vegetation, such as shrubs and grassland; and values of more than 0.5 correspond to dense vegetation such as forests or mature crops.
-
+This map displays the Normalized Difference Vegetation Index, which ranges between -1 and 1, with higher numbers indicating a higher density of green vegetation. Values of less than 0.1 typically indicate water, rock, and otherwise barren land; values of 0.1 to 0.3 are associated with shrubs and grassland; 0.3 to 0.5 corresponds to moderate vegetation; and values of more than 0.5 correspond to dense vegetation such as forests or mature crops.
 Vegetation and green spaces in cities are associated with health benefits and the mitigation of environmental risks. More green space in a city can reduce temperatures and the urban heat island effect, lessen air pollution, and absorb floodwaters. Green spaces can also serve important civic, social, and quality of life functions.
 
 NDVI-based measures do not account for the proximity and spatial arrangement of green spaces within areal units. They also do not address the vertical dimension and density of green urban buildup.
@@ -492,6 +519,10 @@ NDVI-based measures do not account for the proximity and spatial arrangement of 
 Loss of forest areas and wetlands in urban catchments contributes to a reduction in green land cover. As soils are then more likely to be saturated with water, more precipitation runs off, increasing the risk of flash flooding. Halting the loss and degradation of natural systems and promoting their restoration can therefore be critical.
 
 1 arcsecond resolution. Trees are defined as vegetation taller than 5 meters.
+
+### Bullet notes
+
+- There's some method constraint about years of data differing for forest cover and deforestation. Investigate
 
 ##### From data source
 
@@ -599,6 +630,17 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
 
+### Flooding Infrastructure Pluvial
+
+Coastal flooding occurs when water inundates or covers normally dry coastal land as a result of high or rising tides or storm surges. Due to the effects of climate change (e.g. sea level rise and an increase in extreme weather events), damage due to coastal flooding has intensified.
+The infrastructure assets shown here are provided by OpenStreetMap. There may be other roads, health facilities, schools, fire stations and police stations that are not cataloged by OpenStreetMap.
+
+Map data from OpenStreetMap and Fathom, “Flood Hazard: Global 2.0”. See Data Notes for more on the Fathom dataset.
+
+OpenStreetMap data may not include all facilities.
+
+--------
+
 ### Flooding Infrastructure Combined
 
 | Dataset                             | Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
@@ -688,6 +730,14 @@ _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick
 
 --------
 
+### Flooding Built-up Coastal
+
+Coastal flooding is becoming more common in cities due to climate change and other human-related environmental impacts, such as land subsidence and sea level rise.
+
+Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom dataset.
+
+--------
+
 ### Flooding Built-up Combined
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
@@ -697,7 +747,7 @@ _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick
 
 #### Methodology
 
-Intense rainfall in urban areas can generate both pluvial flooding due to the limited capacity of drainage systems, as well as fluvial flooding caused by deluges from river channels. The concurrence of pluvial and fluvial flooding often aggravates the damage potential they individually produce.
+Intense rainfall in urban areas can generate both pluvial flooding due to the limited capacity of drainage systems, as well as fluvial flooding caused by deluges from river channels. The concurrence of pluvial, fluvial and coastal flooding often aggravates the damage potential they individually produce.
 
 ##### From data source
 
@@ -768,6 +818,14 @@ See Data Notes for more on the Fathom dataset.
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
+
+--------
+
+### Flooding Population Coastal
+
+Coastal flooding significantly impacts coastal communities by causing displacement, property damage, and economic loss, disrupting daily life and local economies. Additionally, it exacerbates health risks, undermines infrastructure, and leads to biodiversity loss and ecosystem damage, further intensifying long-term social and environmental challenges.
+
+Map data from WorldPop and Fathom. See Data Notes for more on the Fathom dataset.
 
 --------
 
@@ -851,11 +909,14 @@ _Luijendijk, Arjen, Gerben Hagenaars, Roshanka Ranasinghe, Fedor Baart, Gennadii
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Forest And Buildings removed Copernicus DEM | --- | --- | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
+| Forest And Buildings removed Copernicus DEM | Elevation | Meters above sea level | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
 
 #### Methodology
 
 Elevation informs an area's vulnerability to many natural disasters. The height at which infrastructure, resources, and communities sit relative to normal water levels and tides, flood waters, and storm surges and waves informs their exposure. Elevation information is critical for communities to anticipate the impacts of disasters and to prepare resilient and cost-effective response and redevelopment strategies.
+
+### Bullet notes
+- Are we using FABDEM or USGS EROS?
 
 ##### From data source
 
@@ -879,6 +940,8 @@ _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 #### Methodology
 
 Slope refers to the percentage change in elevation over a certain distance. In hilly or mountainous areas, floods can occur within minutes after heavy rains, while in flat areas, floodwaters can remain for days. Considering the slope of land is important in reducing construction costs, extending services and public facilities, minimizing the risks of hazards like flooding and landslides, and mitigating the impacts of development on natural resources.
+
+- Maybe also add in ease of access and transit
 
 ##### From data source
 
@@ -952,6 +1015,9 @@ This map calculates the likelihood of liquefaction using a combination of indica
 
 footnote: Map data from Zorn & Koks, 2019.
 
+### Bullet notes
+- Note that liquefaction susceptibility can be high while the likelihood of seismic activity is low. Liquefaction susceptibility is the susceptibility in the case of a =n earthquake.
+
 ##### From data source
 
 ##### Our additional processing
@@ -969,13 +1035,15 @@ _Zorn, Conrad, and Elco Koks. 2019. “Global Liquefaction Susceptibility Map.�
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Global Earthquake Model (GEM) Seismic Hazard Map | --- | --- | [Global Earthquake Model](https://maps.openquake.org/map/global-seismic-hazard-map/) | 2018 | NA | Global | 1km? |
+| Global Earthquake Model (GEM) Seismic Hazard Map | --- | --- | [Global Earthquake Model](https://maps.openquake.org/map/global-seismic-hazard-map/) | 2023 | NA | Global | 1km? |
+
+*Note that we are now using the 2023 version as opposed to the 2018 version so we need to update the resolution and maybe other aspects*
 
 #### Methodology
 
 This map depicts the geographic distribution of the Peak Ground Acceleration (PGA) with a 10% probability of being exceeded in 50 years, computed for reference rock conditions (shear wave velocity of 760-800 m/s). Seismic risk in cities has increased mainly due to urbanization, poor land-use planning and construction, inadequate infrastructure and services, and environmental degradation. Urban risk predictions and expected losses from major earthquakes in the future justify proactive risk mitigation activities.
 
-These data and map are derived from the [Global Earthquake Model](https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/), which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses.
+These data and map are derived from the Global Earthquake Model, which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses. See https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/ for more.
 
 ##### From data source
 
@@ -986,7 +1054,7 @@ These data and map are derived from the [Global Earthquake Model](https://web.ar
 #### Limitations
 
 #### Source data citation
-_Pagani, Marco, Julio García-Pelaez, Robin Gee, Kendra Johnson, Valerio Poggi, Michele Simionato, Richard Styron, et al. 2018. “GEM Global Seismic Hazard Map v.2018.1.” https://doi.org/10.13117/GEM-GLOBAL-SEISMIC-HAZARD-MAP-2018.1._
+_Pagani, Marco, Julio García-Pelaez, Robin Gee, Kendra Johnson, Valerio Poggi, Michele Simionato, Richard Styron, et al. 2018. “GEM Global Seismic Hazard Map v.2023.1.” https://doi.org/10.13117/GEM-GLOBAL-SEISMIC-HAZARD-MAP-2018.1._
 
 --------
 
@@ -994,15 +1062,15 @@ _Pagani, Marco, Julio García-Pelaez, Robin Gee, Kendra Johnson, Valerio Poggi, 
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Global Earthquake Model (GEM) Seismic Risk Map | --- | --- | [Global Earthquake Model](https://maps.openquake.org/map/global-seismic-risk-map/) | 2018 | NA | Global | Hexagonal grid of 0.30 x 0.34 decimal degrees (approximately 1,000 km2 at the equator) |
+| Global Earthquake Model (GEM) Seismic Risk Map | --- | --- | [Global Earthquake Model](https://maps.openquake.org/map/global-seismic-risk-map/) | 2023 | NA | Global | Hexagonal grid of 0.30 x 0.34 decimal degrees (approximately 1,000 km2 at the equator) |
 
 #### Methodology
 
-This map indicates the geographic distribution of average annual loss (AAL) in USD normalized by the average construction cost of the respective country (USD/m2) due to ground shaking in the residential, commercial, and industrial building stock, considering contents, structural, and non-structural components. The normalized metric allows a direct comparison of the risk between countries with widely different construction costs. It does not consider the effects of tsunamis, liquefaction, landslides, and fires following earthquakes. The loss estimates are from direct physical damage to buildings due to shaking, and thus damage to infrastructure or indirect losses due to business interruption are not included. Seismic risk in cities has increased mainly due to urbanization, poor land-use planning and construction, inadequate infrastructure and services, and environmental degradation. Urban risk predictions and expected losses from major earthquakes in the future justify proactive risk mitigation activities.
+This map indicates the geographic distribution of average annual loss (AAL) of built-up area due to ground shaking in the residential, commercial, and industrial building stock, considering contents, structural, and non-structural components. It does not consider the effects of tsunamis, liquefaction, landslides, and fires following earthquakes. The loss estimates are from direct physical damage to buildings due to shaking, and thus damage to infrastructure or indirect losses due to business interruption are not included. Seismic risk in cities has increased mainly due to urbanization, poor land-use planning and construction, inadequate infrastructure and services, and environmental degradation. Urban risk predictions and expected losses from major earthquakes in the future justify proactive risk mitigation activities.
 
-Map data from Silva et al, 2018, Global Earthquake Model (GEM) Seismic Hazard Map and Seismic Risk Map, V2018.1.
+Map data from Silva et al, 2023, Global Earthquake Model (GEM) Seismic Hazard Map and Seismic Risk Map, V2023.1.
 
-These data and map are derived from the [Global Earthquake Model](https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/), which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses.
+These data and map are derived from the Global Earthquake Model, which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses. See https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/ for more.
 
 ##### From data source
 
@@ -1066,11 +1134,11 @@ footnote: © ESA Land Cover CCI 2020/ Gannon et.al 2021
 
 --------
 
-### Moisture
+### Drought
 
 #### Methodology
 
-The Normalized Difference Moisture Index (NDMI) detects moisture content in vegetation, and is an indicator of water stress in crops. It is also used to identify vegetation in dry areas with an increased risk of combustion. This map computes NDMI over the June to September 2015-2022
+The Normalized Difference Moisture Index (NDMI) detects moisture content in vegetation, and is an indicator of water stress in crops. It is also used to identify vegetation in dry areas with an increased risk of combustion. This map computes NDMI over the June to September 2014-2023
 
 NDMI measures soil moisture from a range of -1 to 1. Negative values indicates water stress, and positive values may indicate water-logging.
 
@@ -1095,10 +1163,6 @@ footnote: © ESA Land Cover CCI 2020 / Contains modified Copernicus Sentinel dat
 
 #### Methodology
 
-While all of the city has the same likelihood of seismic activity, areas within a city will typically have differing levels of vulnerability, due to factors such as soil and building construction. Liquefaction is a phenomenon where loosely packed or waterlogged sediments, particularly beneath buildings and under structures, lose their strength in response to strong ground shaking. Liquefaction in the event of an earthquake can cause increased damages.
-
-This map calculates the likelihood of liquefaction using a combination of indicators such as peak ground velocity, precipitation and others. Each level determines a threshold of confidence regarding the probability of liquefaction in the particular pixel area.
-
 Map data from Zorn & Koks, 2019. ???
 
 ##### From data source
@@ -1120,7 +1184,7 @@ Map data from Zorn & Koks, 2019. ???
 
 The Fire Weather Index (FWI) measures the potential for wildfire in an area at a given time, by combining measures of moisture, of built-up area, and of ignition spread. Areas with a higher index have a higher potential for wildfire, though the specific relationship between FWI and fire danger is highly localized; therefore values representing high fire potential must be determined locally.
 
-footnote: Map data from NASA’s Global Fire Weather Database.
+footnote: Graph data from NASA’s Global Fire Weather Database.
 
 ##### From data source
 
