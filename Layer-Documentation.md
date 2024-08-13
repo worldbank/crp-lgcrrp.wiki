@@ -53,6 +53,11 @@ Populations and areas are from CityPopulation.de. Note that the extents used by 
 
 This map estimates population numbers per 10,000 m^2^ grid cell. It provides a more consistent representation of population distributions across different landscapes than administrative unit counts. Knowing where people are is critical for impact assessments and intervention plans, especially those focused on service delivery, food security, climate change, network systems and natural disasters.
 
+#### Bullet notes
+- Add in that denser areas also mean more people are exposed to any local hazards
+- There may also be instances where density makes services harder to administer?
+- Because of how the WorldPop data uses census counts to "correct" population density, sometimes there are stark lines where density changes within a city. Often these are the result of the aggregation process and don't mean that density is way higher on one side of the line than the other (We should include the "correction" method in the methodoloy/"how is this made?" and then include the comment about the stark line in the "how to interpret / limitations section)
+
 ##### From data source
 
 ##### Our additional processing
@@ -103,6 +108,14 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 
 This map shows micro-estimates of wealth and poverty relative to the whole country that cover the populated surface at a 2.4 km^2^ resolution. Many critical policy decisions, from strategic investments to the allocation of humanitarian aid, rely on data about the geographic distribution of wealth and poverty.
 
+#### Bullet notes
+- This comes from Meta
+- It uses network data and cellular device movement (verify)
+- Algorithm is proprietary
+- A lot of factors affect network connectivity and data usage so it's important to recognize this is a _relative_ wealth index: it can be useful for observing wealth patterns within an area, but isn't necessarily as useful for comparing between places (similar to land surface temperature); this is maybe more blurry within a single country but probably still applies
+- (So far we have been showing numbers for RWI but I am switching to showing a "less wealthy" → "more wealthy" spectrum
+- Investigate: what does Meta do about commercial areas? I imagine data connectivity is higher in these areas, but that doesn't mean people living there are wealthier. Basically: are the higher wealth areas the areas where higher wealth people live or where they spend time?
+
 ##### From data source
 
 ##### Our additional processing
@@ -118,33 +131,6 @@ _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. �
 
 ## Economic Activity
 
---------
-
-### National Shares (Chart Only)
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Global Cities Database | GDP | --- | Oxford Economics | 2022 | 2000-2040 | Global | City-level |
-| Global Cities Database | Employment | --- | Oxford Economics | 2022 | 2000-2040 | Global | City-level |
-
-#### Methodology
-
-Urbanization and economic growth go hand in hand, in that higher levels of development are correlated with a greater concentration of production and population in cities. If managed well, cities:
-- connect jobs and workers, allowing people to find employment that matches their skill sets​;
-- connect businesses with each other, allowing clusters of firms to share pools of labor and inputs, specialize and collaborate, and glean knowledge and ideas from others in their industry​;
-- connect urban residents to more extensive markets and increase their access to a variety of choices
-
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
-
-[Oxford Citation]
 
 --------
 
@@ -156,7 +142,17 @@ Urbanization and economic growth go hand in hand, in that higher levels of devel
 
 #### Methodology
 
-This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity\\: where there is more artificial light, there is generally more commercial activity.
+This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity: where there is more artificial light, there is generally more commercial activity.
+
+### Bullet notes
+- Emphasize that this is a proxy
+- Certain types of economic activity have a much greater nighttime radiance than others: e.g., a bustling daytime market will show very little activity whereas an all night gas station on a city's peripheral highway will show lots of activity (but that doesn't mean its an economic center)
+- Airports typically show lots of radiance. On one hand, an active airport *is* a place of a certain kind of economic activity, but it likely isn't the commercial district of a city
+- It's important then to remember that this is showing nighttime lights and not actual economic activity (BN: it might actually be good to just call this layert nighttime lights)
+- There are other interpretations of nighttime lights: why would a place be lit at night? It could be lit because it is a shopping district that people visit at night, but it could also be becaue there are lots of security lights (which I believe is actually why it's associated with economic activity). Security lights could mean a wealthier residential neighborhood or a train yard
+- I don't believe there is any additional calculation done to the nighttime lights to narrow them to economic activity
+- Maybe an exercise would be to talk through what nighttime lights could actually be showing
+- What time does VIIRS pass over Bangladesh?
 
 ##### From data source
 
@@ -180,6 +176,10 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 #### Methodology
 
 The map illustrates monthly temporal changes from 2014 to 2022 in the emission of nighttime lights, indicating changes in economic activity. Positive values represent an increase in the intensity of nighttime light emission and, by proxy, economic activity, while negative values represent a decrease in the intensity of nighttime light emission, and economic activity.
+
+### Bullet notes
+- Just the derivative of economic activity over time
+- All of the above about activity applies here as well
 
 ##### From data source
 
@@ -205,6 +205,15 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
 #### Methodology
+
+### Bullet notes
+- Can we got to 2019 now?
+- Talk about the various reasons for expansion?
+- Talk about possibiltiy of increased exposure?
+- Talk about need for new services
+- The problems and benefits that arise from newer and older settlements
+- Acknowledge that we don't have data for before 1985 and there's a big difference between 1980 and 1580 development
+- Places can be redeveloped
 
 ##### From data source
 
