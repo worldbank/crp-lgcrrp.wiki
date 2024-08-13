@@ -1,12 +1,4 @@
 
-## Setting The Context
-
---------
-
-### Basic City Info
-
-footnote: The black and yellow boundary marks the area of interest for the City Scan.
-
 ## Demographics
 
 --------
@@ -20,17 +12,9 @@ footnote: The black and yellow boundary marks the area of interest for the City 
 
 #### Methodology
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
 Population figures are typically used as a denominator for many indicators, and are a measure of demand for services. The line chart above summarizes the city's population change according to census and other public data. High growth of urban populations, caused by rates of natural increase (more births than deaths) in urban areas, migration from rural to urban areas, and the transformation of rural settlements into urban places, puts pressure on cities to meet the new demand.
 
-#### Source data citation
+**Source data citation**
 [Oxford Citation]
 
 Thomas Brinkhoff: City Population, http://www.citypopulation.de (or the URL of the specific page)
@@ -58,15 +42,7 @@ This map estimates population numbers per 10,000 m^2^ grid cell. It provides a m
 - There may also be instances where density makes services harder to administer?
 - Because of how the WorldPop data uses census counts to "correct" population density, sometimes there are stark lines where density changes within a city. Often these are the result of the aggregation process and don't mean that density is way higher on one side of the line than the other (We should include the "correction" method in the methodoloy/"how is this made?" and then include the comment about the stark line in the "how to interpret / limitations section)
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
 
@@ -84,15 +60,7 @@ This column chart classifies the city's population according to age group, formi
 
 Reproductive age is defined as 15–49. Working age is defined as 15–64.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
 
@@ -116,21 +84,12 @@ This map shows micro-estimates of wealth and poverty relative to the whole count
 - (So far we have been showing numbers for RWI but I am switching to showing a "less wealthy" → "more wealthy" spectrum
 - Investigate: what does Meta do about commercial areas? I imagine data connectivity is higher in these areas, but that doesn't mean people living there are wealthier. Basically: are the higher wealth areas the areas where higher wealth people live or where they spend time?
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. “Microestimates of Wealth for All Low- and Middle-Income Countries.” Proceedings of the National Academy of Sciences 119 (3): e2113658119. https://doi.org/10.1073/pnas.2113658119._
 
 ----------------
 
 ## Economic Activity
-
 
 --------
 
@@ -154,15 +113,7 @@ This map measures the total emissions of nighttime lights from the monthly avera
 - Maybe an exercise would be to talk through what nighttime lights could actually be showing
 - What time does VIIRS pass over Bangladesh? Is it 1:30ish globally?
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
 
 --------
@@ -181,15 +132,7 @@ The map illustrates monthly temporal changes from 2014 to 2022 in the emission o
 - Just the derivative of economic activity over time
 - All of the above about activity applies here as well
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
 
 ----------------
@@ -215,15 +158,7 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 - Acknowledge that we don't have data for before 1985 and there's a big difference between 1980 and 1580 development
 - Places can be redeveloped
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
 
 --------
@@ -236,15 +171,7 @@ This map shows the imperviousness percentage of the city’s surfaces, as measur
 
 Separate from population density, built-up density can indicate where more interactivity between people is likely to take place. In general, benefits of built-up density can include greater economic activity, higher energy efficiency, and more room for nearby open spaces. 
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 [WSF]???
 
@@ -263,15 +190,7 @@ Land cover refers to the ground surface cover, including vegetation, urban infra
 ### Bullet notes
 - Maybe acknowledge that the source of this is different from WSF so the built-up areas might slightly differ
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Zanaga, Daniele, Ruben Van De Kerchove, Wanda De Keersmaecker, Niels Souverijns, Carsten Brockmann, Ralf Quast, Jan Wevers, et al. 2021. “ESA WorldCover 10 m 2021 V200.” Zenodo. https://doi.org/10.5281/zenodo.5571936._
 
 --------
@@ -290,15 +209,7 @@ Cities built since the 1900s with grid-based urban planning exhibit a clear “c
 
 Cities with a highly organic urban form, and limited top-down planning, exhibit a heterogeneous set of edge bearings, equally spread across all corners of the compass (e.g. Kigali), generating a circular distribution. In other cases, partial areas within a highly planned city coexist alongside organic patterns for the remaining city, creating a hybrid pattern.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
@@ -313,15 +224,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 Intersection density is a measure of network compactness, conveying information about street connectivity. The amount and types of intersections in a road network help determine how a local community functions and the character of the streets themselves. In a good street network, most streets should connect at both ends. A high level of connectivity provides an efficient platform for dispersing traffic, facilitating route choice, and creating more comfortable conditions for people who travel by foot, bike, or transit.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
@@ -336,15 +239,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 Using a proximity analysis along the existing road network, this map identifies the areas that are most- and least-accessible to schools. The analysis includes all facilities classified in OpenStreetMap as a school, kindergarten, college or university. Note that there may be more schools that are not included in OpenStreetMap.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
@@ -359,15 +254,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 Using a proximity analysis along the existing road network, this map identifies the areas that are most- and least-accessible to schools. The analysis includes all facilities classified in OpenStreetMap as a health amenity, clinic, or hospital. Note that there may be more health facilities that are not included in OpenStreetMap.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 ## Climate Conditions
@@ -395,15 +282,7 @@ The [Global Solar Atlas](https://globalsolaratlas.info) uses generalized theoret
   - Solar availability differs by time of year, as there is more and less cloud cover in different months
   - Typically solar energy is more sustainable when the solar availability is more similar year round (a ratio of high:low below 2:1 is good) as it means that most of the capacity can be used most months
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Global Solar Atlas.” n.d. https://globalsolaratlas.info/._
 
 _Data obtained from the “Global Solar Atlas 2.0, a free, web-based application is developed and operated by the company Solargis s.r.o. on behalf of the World Bank Group, utilizing Solargis data, with funding provided by the Energy Sector Management Assistance Program (ESMAP). For additional information: https://globalsolaratlas.info_
@@ -435,15 +314,7 @@ PM2.5 Grids are derived using annual data from 1998-2019 represent near-surface 
 - What kinds of places have higher and lower? Typically coastal has lower because of wind. Do valleys have worse?
 - How does this relate to LST?
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Center For International Earth Science Information Network-CIESIN-Columbia University. 2022. “Global Annual PM2.5 Grids from MODIS, MISR and SeaWiFS Aerosol Optical Depth (AOD), 1998-2019, V4.GL.03.” Palisades, NY: NASA Socioeconomic Data and Applications Center (SEDAC). https://doi.org/10.7927/FX80-4N39._
 
 --------
@@ -465,15 +336,7 @@ This map shows average surface temperatures from June through September, 2014–
 - How this differs from air temp (it's in the write up above but maybe expand on)
 - We often use this to write about urban heat island effect, but apparently that needs to be measured at night (because the urban heat island effect is about nighttime heat retention). So, when is this measured? and acknowledge that it's only partially useful for discussing urban heat islands
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 Landsat 8-9 OLI (Operational Land Imager) and TIRS (Thermal Infrared Sensor) Level-2 Science Products.” U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6._
 
 --------
@@ -491,15 +354,7 @@ Vegetation and green spaces in cities are associated with health benefits and th
 
 NDVI-based measures do not account for the proximity and spatial arrangement of green spaces within areal units. They also do not address the vertical dimension and density of green urban buildup.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 [NDVI Citation]
 
 --------
@@ -524,15 +379,7 @@ Loss of forest areas and wetlands in urban catchments contributes to a reduction
 
 - There's some method constraint about years of data differing for forest cover and deforestation. Investigate
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Hansen, M. C., P. V. Potapov, R. Moore, M. Hancher, S. A. Turubanova, A. Tyukavina, D. Thau, et al. 2013. “High-Resolution Global Maps of 21st-Century Forest Cover Change.” Science 342 (6160): 850–53. https://doi.org/10.1126/science.1244693._
 
 ## Risk Identification
@@ -551,15 +398,7 @@ These events are recorded in the Dartmouth Flood Observatory’s Global Active A
 
 See Data Notes for more information on the archive and its severity classifications.'
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Brakenridge, G.R. n.d. “Global Active Archive of Large Flood Events.” Dartmouth Flood Observatory, University of Colorado. https://floodobservatory.colorado.edu/Archives/index.html._
 
 --------
@@ -581,15 +420,7 @@ See Data Notes for more on the Fathom dataset.
 
 OpenStreetMap data may not include all facilities.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
@@ -614,15 +445,7 @@ See Data Notes for more on the Fathom dataset.
 
 OpenStreetMap data may not include all facilities.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
@@ -658,15 +481,7 @@ See Data Notes for more on the Fathom dataset.
 
 OpenStreetMap data may not include all facilities.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
@@ -687,15 +502,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 footnote: Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom 
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
@@ -715,15 +522,7 @@ Tarmacked and paved surfaces, which limit water infiltration and increase the sp
 
 footnote: Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom dataset.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
@@ -749,15 +548,7 @@ Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom datas
 
 Intense rainfall in urban areas can generate both pluvial flooding due to the limited capacity of drainage systems, as well as fluvial flooding caused by deluges from river channels. The concurrence of pluvial, fluvial and coastal flooding often aggravates the damage potential they individually produce.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
@@ -777,15 +568,7 @@ Human settlements along streams and river basins are highly vulnerable to the fl
 
 See Data Notes for more on the Fathom dataset.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
@@ -805,15 +588,7 @@ One consequence of increased population density in cities is an increase in impe
 
 See Data Notes for more on the Fathom dataset.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
@@ -842,15 +617,7 @@ When populations are exposed, vulnerable, dense, and ill-prepared, the effects o
 
 See Data Notes for more on the Fathom dataset.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
 
 _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
@@ -865,15 +632,7 @@ In urban settings along coastlines, rising seas often exacerbate flooding, shore
 
 SSP2-4.5 and SSP5-8.5 are each projected scenarios of climate change. SSP2-4.5 represents a future of intermediate greenhouse gas emissions, and an estimated 2.7°C increase in global temperatures by the end of the century. SSP5-8.5 represents a future of high greenhouse gas emissions, and an estimated 4.4°C increase in global temperatures. SSP stands for Shared Socio-economic Pathway, and is used by IPCC reports to differentiate possible futures.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 [Climate Central] This is changing to Fathom
 
@@ -891,15 +650,7 @@ Coastal erosion refers to the loss or displacement of land along coastlines, owi
 
 Positive change in coastline is accretion, while negative change is erosion.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 _Luijendijk, Arjen, Gerben Hagenaars, Roshanka Ranasinghe, Fedor Baart, Gennadii Donchyts, and Stefan Aarninkhof. 2018. “The State of the World’s Beaches.” Scientific Reports 8 (1): 6641. https://doi.org/10.1038/s41598-018-24630-6._
 
@@ -918,15 +669,7 @@ Elevation informs an area's vulnerability to many natural disasters. The height 
 ### Bullet notes
 - Are we using FABDEM or USGS EROS?
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 
 --------
@@ -943,15 +686,7 @@ Slope refers to the percentage change in elevation over a certain distance. In h
 
 - Maybe also add in ease of access and transit
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 
 --------
@@ -968,15 +703,7 @@ This indicator refers to the likelihood that a landslide will occur in a particu
 
 This map combines satellite observations of rainfall with an assessment of the underlying susceptibility of the terrain. Steep slopes are the most important factor in a landscape’s susceptibility to landslides. Others include deforestation, presence of roads, strength of the bedrock and soils, and location of fault lines.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Stanley, Thomas, and Dalia B. Kirschbaum. 2017. “A Heuristic Approach to Global Landslide Susceptibility Mapping.” Natural Hazards 87 (1): 145–64. https://doi.org/10.1007/s11069-017-2757-y._
 
 --------
@@ -985,15 +712,7 @@ _Stanley, Thomas, and Dalia B. Kirschbaum. 2017. “A Heuristic Approach to Glob
 
 #### Methodology
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 
 National Geophysical Data Center / World Data Service (NGDC/WDS): NCEI/WDS Global Significant Earthquake Database. NOAA National Centers for Environmental Information. DOI:10.7289/V5TD9V7K
 
@@ -1018,15 +737,7 @@ footnote: Map data from Zorn & Koks, 2019.
 ### Bullet notes
 - Note that liquefaction susceptibility can be high while the likelihood of seismic activity is low. Liquefaction susceptibility is the susceptibility in the case of a =n earthquake.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Zorn, Conrad, and Elco Koks. 2019. “Global Liquefaction Susceptibility Map.” Zenodo. https://doi.org/10.5281/ZENODO.2583746._
 
 --------
@@ -1045,15 +756,7 @@ This map depicts the geographic distribution of the Peak Ground Acceleration (PG
 
 These data and map are derived from the Global Earthquake Model, which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses. See https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/ for more.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _Pagani, Marco, Julio García-Pelaez, Robin Gee, Kendra Johnson, Valerio Poggi, Michele Simionato, Richard Styron, et al. 2018. “GEM Global Seismic Hazard Map v.2023.1.” https://doi.org/10.13117/GEM-GLOBAL-SEISMIC-HAZARD-MAP-2018.1._
 
 --------
@@ -1072,15 +775,7 @@ Map data from Silva et al, 2023, Global Earthquake Model (GEM) Seismic Hazard Ma
 
 These data and map are derived from the Global Earthquake Model, which provides information on probabilistic earthquake risk; at its scale, it does not address the vulnerability to earthquakes of individual structures or sub-regions. An earthquake with moderate damage potential can cause structural damage to unreinforced masonry buildings and the movement of wood-frame houses. See https://web.archive.org/web/20120306024658/http://quake.abag.ca.gov/shaking/mmi/plaintext/ for more.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation (Chicagoify)
+**Source data citation** (Chicagoify)
 _V Silva, D Amo-Oduro, A Calderon, J Dabbeek, V Despotaki, L Martins, A Rao, M Simionato, D Viganò, C Yepes, A Acevedo, N Horspool, H Crowley, K Jaiswal, M Journeay, M Pittore (2018). Global Earthquake Model (GEM) Seismic Risk Map (version 2018.1). DOI: 10.13117/GEM-GLOBAL-SEISMIC-RISK-MAP-2018.1_
 
 --------
@@ -1101,15 +796,7 @@ Map data from OpenStreetMap.
 
 Criticality is measured by calculating *betweenness* for each segment. Betweenness for a segment is calculated by mapping the shortest path from each intersection to every other intersection, and then taking the percentage of all trips that use that segment.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
@@ -1121,15 +808,7 @@ This layer visualizes the burnability factor of each land cover classification, 
 
 footnote: © ESA Land Cover CCI 2020/ Gannon et.al 2021
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 [???]
 
 --------
@@ -1146,15 +825,7 @@ The stresses introduced by low soil moisture are borne by agricultural crops and
 
 footnote: © ESA Land Cover CCI 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium / Gannon et al 2021
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 [???]
 
 --------
@@ -1165,15 +836,7 @@ footnote: © ESA Land Cover CCI 2020 / Contains modified Copernicus Sentinel dat
 
 Map data from Zorn & Koks, 2019. ???
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 [???]
 
 --------
@@ -1186,13 +849,5 @@ The Fire Weather Index (FWI) measures the potential for wildfire in an area at a
 
 footnote: Graph data from NASA’s Global Fire Weather Database.
 
-##### From data source
-
-##### Our additional processing
-
-#### Potential uses
-
-#### Limitations
-
-#### Source data citation
+**Source data citation**
 [???]
