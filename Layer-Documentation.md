@@ -843,6 +843,10 @@ Map data from Zorn & Koks, 2019. ???
 
 ### FWI
 
+| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
+|---------|---------|---------|---------|---------|---------|---------|---------|
+| Global Fire WEather Database | Fire Weather Index | - | NASA | 2015 | 1990-Present | Global | 0.5° latitude by 2/3° longitude |
+
 #### What is this?
 
 The Fire Weather Index (FWI) measures the potential for wildfire in an area at a given time, by combining measures of moisture, built-up area, and ignition spread. Areas with a higher index have a higher potential for wildfire, though the specific relationship between FWI and fire danger is highly localized; therefore values representing high fire potential must be determined locally.
@@ -870,7 +874,116 @@ FWI values must be compared locally: months with higher FWI values represent per
 - The FWI only relies on meteorological variables and therefore only captures the risk of wildfire from an atmospheric perspective.
 - It does not include three important factors of wildfire risk and spread including: (1) vegetation/fuel availability, (2) ignition (natural or human-caused), and (3) fire suppression and management. As a result, not all extreme fire weather days will result in a wildfire.
 
-footnote: https://climatedataguide.ucar.edu/climate-data/canadian-forest-fire-weather-index-fwi
+footnote: https://climatedataguide.ucar.edu/climate-data/canadian-forest-fire-weather-index-fwi.
 
 **Source data citation**
-[???]
+Field, R. D., A. C. Spessa, N. A. Aziz, A. Camia, A. Cantin, R. Carr, W. J. de Groot, et al. 2015. “Development of a Global Fire Weather Database.” Natural Hazards and Earth System Sciences 15 (6): 1407–23. https://doi.org/10.5194/nhess-15-1407-2015.
+
+--------
+
+### Lightning flash rate density
+
+| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
+|---------|---------|---------|---------|---------|---------|---------|---------|
+| TRMM LIS Very High Resolution Climatology (VHRC) | Flash Rate Density | fl km<sup>–2</sup> yr<sup>–1</sup> | NASA | 2016 | 1998-2013 | Global | 0.1° (approx. 11km at the equator) |
+
+#### What is this?
+
+The lightning flash rate density here refers to the mean annual flash rate density, which is the total lightning flashes per year per square kilometer. It comes from a NASA dataset called the LIS 0.1 Degree Very High Resolution Gridded Lightning Full Climatology (VHRFC) dataset, which measures the distribution and variability of total lightning occurring in the Earth's tropical and subtropical regions.
+
+footnote: “LIS 0.1 DEGREE VERY HIGH RESOLUTION GRIDDED LIGHTNING FULL CLIMATOLOGY (VHRFC) V1.” n.d. NASA. https://cmr.earthdata.nasa.gov/search/concepts/C1979883245-GHRC_DAAC.html.
+
+#### Why use it?
+
+- This information can be used for severe storm detection and analysis, which can help cities prepare for and prevent potential lightning damages.
+- The Khasi Hills, on the border between India and Bangladesh, is one of the lightning hotspots in Asia.
+- UN data shows that Bangladesh loses 300 lives per year due to lightning strikes, a figure that is starkly higher compared to that of the United States, with less than 20 deaths per year.
+- Deaths caused by lightning are rising in Bangladesh, and extreme weather caused by climate change is to blame for the increase in fatalities.
+
+footnote: Albrecht, Rachel I., Steven J. Goodman, Dennis E. Buechler, Richard J. Blakeslee, and Hugh J. Christian. 2016. “Where Are the Lightning Hotspots on Earth?,” November. https://doi.org/10.1175/BAMS-D-14-00193.1.
+footnote: “Bangladesh: Climate Change Is Increasing Lightning Deaths.” 2024. PreventionWeb. January 26, 2024. https://www.preventionweb.net/news/climate-change-increasing-lightning-deaths-bangladesh.
+
+#### How is this made?
+
+- The lightning flash measurements are taken by the Lightning Imaging Sensor (LIS) instrument on board the NASA Tropical Rainfall Measuring Mission (TRMM) launched in November 1997. It is designed to detect lightning from space during both day and night with storm-scale resolution. The LIS was powered off and the TRMM mission ended data collection on 8 April 2015, terminating a mission lasting a total of 17+ years.
+- TRMM started its descending path to decommissioning in 2014 with several instrument outages during the period, which the dataset authors expect could introduce uncertainties on the lightning data. Therefore, 2014 and 2015 data were not included in the dataset.
+
+footnote: Albrecht, Rachel I., Steven J. Goodman, Dennis E. Buechler, Richard J. Blakeslee, and Hugh J. Christian. 2016. “Where Are the Lightning Hotspots on Earth?,” November. https://doi.org/10.1175/BAMS-D-14-00193.1.
+
+#### How should we interpret it?
+
+The number of lightning flashes is only one factor in the fatalities caused by lightnings. The majority of victims of lightning are farmers, who are vulnerable to the elements as they work the fields through the rainy monsoon months in the spring and summer. Therefore, higher lightning flash rate density does not necessarily mean higher fatality rates. The vulnerability of the local population—especially outdoor workers during monsoons—plays a big part as well.
+
+footnote: Vaidyanathan, Rajini. 2023. “Bangladesh Sees Dramatic Rise in Lightning Deaths Linked to Climate Change.” BBC, December 31, 2023. https://www.bbc.com/news/world-asia-67779223.
+
+--------
+
+### Climate Projections Overview
+
+##### What is this, and how is this made?
+
+Climate projection models are tools that scientists use to predict how the Earth's climate might change in the future. These models simulate the interactions between the atmosphere, oceans, land, and ice, taking into account factors like greenhouse gas emissions and natural climate processes. By running these models under different scenarios, scientists can estimate potential changes in temperature, precipitation, sea level, and other climate-related factors over time. This helps us understand and prepare for future climate conditions.
+
+Because the climate is very complex, different models might emphasize various aspects of the climate system or use slightly different assumptions, so by combining them into a multi-model ensemble, scientists can average out individual biases and gain a more robust and reliable prediction of future climate changes. This approach also helps identify where models agree or disagree, improving confidence in the results.
+
+The climate projections in this analysis are directly adapted from the Climate Change Knowledge Portal (CCKP), which computes a range of climate indicators using median values of multi-model ensembles derived from the sixth phase of the Coupled Model Intercomparison Project (CMIP6). Up to 31 CMIP6 models are used in the CCKP-CMIP6 collection. CCKP defines the 20-year window of 1995-2014 as the reference period, and any future projections are compared against the climate condition during this reference period, so that we can gauge the magnitude of climatic changes. The future period used in this analysis is 2024-2100.
+
+Moreover, SSP scenarios, or Shared Socioeconomic Pathways, are a set of narratives that describe different possible futures based on varying levels of social, economic, and environmental development. These scenarios are used in climate modeling to explore how different societal choices might impact greenhouse gas emissions and, consequently, climate change. 
+
+To disentangle the deep uncertainties embedded in climate models and to effectively inform decision-making on adaptation strategies, this analysis presents climate projections for X Shared Socioeconomic Pathways (SSPs): [TBD], each with its corresponding levels of designated Radiative Forcing (W/m2) by 2100 (radiative forcing is a measure of how much the Earth's energy balance is changed by factors like greenhouse gases, aerosols, or changes in solar energy).
+
+##### Why use it?
+
+Bangladesh is particularly vulnerable to climate change due to its low-lying geography, dense population, and reliance on agriculture. The country faces increased risks of severe flooding, stronger cyclones, rising sea levels, and more intense heatwaves. These changes threaten homes, crops, and livelihoods, especially in coastal and rural areas. Climate change also exacerbates existing challenges like poverty and food security, making it crucial for Bangladesh to prepare and adapt to these growing threats.
+
+The climate projections can help predict future risks like flooding, heatwaves, and sea-level rise. By understanding these potential changes, cities can make better decisions to protect communities, infrastructure, and livelihoods, ensuring a safer and more resilient future for the residents.
+
+##### How should we interpret it?
+
+Climate model projections are valuable tools for understanding how climate change could impact cities, but they come with some caveats. These models are based on assumptions and scenarios that may not perfectly predict the future, so there's some uncertainty in the results. They also operate on large scales, so local factors unique to a city might not be fully captured. To help overcome some of the limitations, we include more detailed versions of the climate projection graphs that paint a fuller picture of the full range of model predictions, so that cities have a more comprehensive understanding of the potential hazards they might confront in the upcoming decades. Whenever possible, the climate projections should be used alongside other local data and expert advice when planning for climate impacts.
+
+This analysis focuses on indicators related to temperature and precipitation to gain a rough understanding of possible changes in future heat, flood, and cold spell hazards. The following part explains each indicator in greater detail.
+
+footnote: CCKP Metadata.
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
+
+#### Mean temperature and maximum of daily max-temperature
+
+##### What is this?
+
+##### Why use it?
