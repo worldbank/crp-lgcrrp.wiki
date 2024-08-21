@@ -77,17 +77,21 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Relative Wealth Index | --- | --- | [Data for Good at Meta](https://data.humdata.org/dataset/relative-wealth-index) | 2021 | 2021 | 93 low and middle-income countries | 2400m |
 
-**Methodology**
+**What is it?** 
 
-This map shows micro-estimates of wealth and poverty relative to the whole country that cover the populated surface at a 2.4 km^2^ resolution. Many critical policy decisions, from strategic investments to the allocation of humanitarian aid, rely on data about the geographic distribution of wealth and poverty.
+Relative wealth is a micro-estimate of wealth and poverty relative to the whole country that covers the populated surface at a 2.4 km^2 resolution. The data has been generated for nearly 100 low and middle income (LIMC) countries globally. 
 
-**Bullet notes**
-- This comes from Meta
-- It uses network data and cellular device movement (verify)
-- Algorithm is proprietary
-- A lot of factors affect network connectivity and data usage so it's important to recognize this is a _relative_ wealth index: it can be useful for observing wealth patterns within an area, but isn't necessarily as useful for comparing between places (similar to land surface temperature); this is maybe more blurry within a single country but probably still applies
-- (So far we have been showing numbers for RWI but I am switching to showing a "less wealthy" → "more wealthy" spectrum
-- Investigate: what does Meta do about commercial areas? I imagine data connectivity is higher in these areas, but that doesn't mean people living there are wealthier. Basically: are the higher wealth areas the areas where higher wealth people live or where they spend time?
+**Why use it?** 
+
+Relative wealth is an effective way to identify wealth disparity in a region to amplify resource allocation and targeted interventions, such as public investments, housing projects, and job creation programs. It can also help ensure the equitable development of infrastructure and services like schools, healthcare facilities, and public amenities, and help better ensure that regardless of economic status, access to quality essential services in healthy environments is not inhibited. It can also better inform zoning policy, such that in a lower income region, mixed-use development may help promote economic diversity and overall improved access to jobs, education, and retail services. 
+
+**How is this made?** 
+
+The dataset was developed by Meta. It leveraged ground truth measurements of household wealth collected from face-to-face surveys by the United States Agency for International Development from 66,819 villages in 56 LMIC’s. This ground truth data is linked to other non-traditional data sources, such as satellite imagery, cellular network data, topographic maps, and privacy protected connectivity data. The data is processed to develop quantitative features per each village to be used in various computational algorithms, which then are used to train a supervised machine learning model that predicts the relative wealth of each populated grid cell on the planet, even those without ground truth data. 
+
+**How should we interpret it?** 
+
+Areas with positive values have overall greater wealth in comparison to the rest of the country, whereas negative values have overall lesser wealth in comparison to the rest of the country. While this map can provide general spatial trends of wealth and poverty, it is important to note the algorithm is proprietary, and a lot of factors affect network connectivity and data usage thus it can be useful for observing wealth patterns within an area but may not be useful for cross-comparison among different regions. 
 
 **Source data citation**
 _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. “Microestimates of Wealth for All Low- and Middle-Income Countries.” Proceedings of the National Academy of Sciences 119 (3): e2113658119. https://doi.org/10.1073/pnas.2113658119._
@@ -129,14 +133,29 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
 
-**Methodology**
+**What is it?** 
 
-The map illustrates monthly temporal changes from 2014 to 2022 in the emission of nighttime lights, indicating changes in economic activity. Positive values represent an increase in the intensity of nighttime light emission and, by proxy, economic activity, while negative values represent a decrease in the intensity of nighttime light emission, and economic activity.
+Economic activity is a measure of the monthly average radiance from nighttime lights. Nighttime lights are often a common proxy for economic activity because greater artificial light means more commercial activity.  
 
-**Bullet notes**
-- Just the derivative of economic activity over time
-- All of the above about activity applies here as well
+**Why use it?** 
 
+Nighttime light radiance is correlated with economic activity in urban areas such as commercial activity, urbanization, and industrial activity. 
+
+Nighttime lights data is available globally from the Visible Infrared Imaging Radiometer Suite (VIIRS). VIIRS captures this data at 01:30 local time, meaning it is consistent and reliable, and the continuous monitoring of economic activity over large areas can supplement regions with scarce economic activity data 
+
+While most global economic indicator data is available at a national level, nighttime lights can be disaggregated to smaller spatial resolutions which is great for city/neighborhood contexts rather than analyzing at a national level 
+
+Nighttime lights are particularly useful in measuring economic activity in informal economies which is often not captured in traditional economic activity data 
+
+Also signifies changes in infrastructure development and urbanization which denote urban growth and economic development 
+
+**How is this made?** 
+
+VIIRS observations are made crossing the equator at around 01:30 local time. The data is collected, geolocated, and calibrated, thus creating a daily value of nanowatts per square centimeter per steradian. The daily values are aggregated into an average monthly value, and the values reflected on the map are the average of every month between 2014 and 2022. 
+
+**How should we interpret it?** 
+
+Areas of higher nighttime light emission should be seen as indicators of high economic activity; however, it is a proxy of economic activity rather than a true measure of it. Other caveats include that certain types of economic activity may have higher rates of nighttime emission than others (e.g., A daytime market vs. A gas station). Other economic activities, such as airports or industrial centers, may have high rates of nighttime light emission but may not necessarily be the centers of economic activity. 
 **Source data citation**
 _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
 
