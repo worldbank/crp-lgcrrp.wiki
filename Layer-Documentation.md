@@ -37,7 +37,7 @@ Populations and areas are from CityPopulation.de. Note that the extents used by 
 
 This map estimates population numbers per 10,000 m^2^ grid cell. It provides a more consistent representation of population distributions across different landscapes than administrative unit counts. Knowing where people are is critical for impact assessments and intervention plans, especially those focused on service delivery, food security, climate change, network systems and natural disasters.
 
-**Bullet notes
+**Bullet notes**
 - Add in that denser areas also mean more people are exposed to any local hazards
 - There may also be instances where density makes services harder to administer?
 - Because of how the WorldPop data uses census counts to "correct" population density, sometimes there are stark lines where density changes within a city. Often these are the result of the aggregation process and don't mean that density is way higher on one side of the line than the other (We should include the "correction" method in the methodoloy/"how is this made?" and then include the comment about the stark line in the "how to interpret / limitations section)
