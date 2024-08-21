@@ -174,16 +174,23 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
-**Methodology**
+**What is it?** 
 
-**Bullet notes**
-- Can we got to 2019 now?
-- Talk about the various reasons for expansion?
-- Talk about possibiltiy of increased exposure?
-- Talk about need for new services
-- The problems and benefits that arise from newer and older settlements
-- Acknowledge that we don't have data for before 1985 and there's a big difference between 1980 and 1580 development
-- Places can be redeveloped
+Built-up area is a map of the location and extent of urbanized land. The map denotes in what year the area became urbanized.  
+
+**Why use it?** 
+
+Understanding the location of urbanized areas has several implications for the provision of public services and infrastructure, transportation networks, and resilience planning. Also understanding when the land was urbanized contextualizes the age of buildings and infrastructure in a region, which can have implications for the health and resilience of the built environment.  
+
+Regarding Bangladesh, there has been rapid urbanization over the last 50 years that has caused increased rates of sprawl and informal settlements. Unplanned neighborhoods in peri-urban areas have suffered from congestion, narrow roadways, public health hazards, and inadequate drainage and sanitation infrastructure. Moreover, discrepancies in older versus newer settlements (in addition to informal settlements) can provide a variety of challenges in infrastructure demands. 
+
+**How is this made?** 
+
+The World Settlement Footprint developed the WSF Evolution data set to look at urban change between 1985 to 2015. Because existing global layers provide limited time steps and poor quality, WSF developed an iterative approach using past settlement extents using Landsat data, available from 1985 at a 30-meter resolution. Using various measures and spectral indices, WSF iteratively generated settlement and non-settlement training settlements to create a machine learning model to predict when settlements expanded. 
+
+**How should we interpret it?** 
+
+The map displays when land was urbanized in 5-year ranges, which provides insight as to the spatial-temporal patterns of urban change. However, there are gaps in the data. WSF does not account for areas that went from urbanized to non-urbanized (this is a much rarer phenomenon). Land that was already urbanized prior to 1985 is also not accounted for, and there can be drastic differences between settlements developed in 1980 versus much earlier development. Areas can also be redeveloped which may affect the overall accuracy of the temporal measure of urbanization.  
 
 **Source data citation**
 _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
@@ -210,12 +217,29 @@ Separate from population density, built-up density can indicate where more inter
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | ESA WorldCover | --- | --- | [European Space Agency](https://esa-worldcover.org/en) | 2020 | 2020, 2021 | Global | 10m |
 
-**Methodology**
+**What is it?** 
 
-Land cover refers to the ground surface cover, including vegetation, urban infrastructure, water, and bare soil, among other classifications. Identifying land cover type helps to understand land utilization and inform planning policies and programs.
+Land cover data refers to the land surface cover including vegetation, urban infrastructure, water, bare soil, among other types.  
 
-**Bullet notes**
-- Maybe acknowledge that the source of this is different from WSF so the built-up areas might slightly differ
+**Why use it?** 
+
+Identifying land cover types provides a greater understanding of how land is utilized (both how much land is used for a specific class and where that land cover is concentrated). Understanding land cover helps can help inform sustainable areas for development, balance between urban growth with environmental conservation, reduction of deforestation, habitat loss, and flood risk, and climate change adaptation. This also is integral for zoning and land use planning to ensure efficient and organized uses for land and maximize social and economic benefits of residential, commercial, industrial, agricultural, and conservation areas. 
+
+In Bangladesh: 
+
+Rapid urban growth has led to an increase in urbanized land and urban sprawl into peri-urban and rural communities.  
+
+Increased demand of food has required a greater need for agricultural land, causing natural areas to be converted to agricultural fields, and the intensification of agriculture can transform land cover types 
+
+Overall increases in aquaculture too, especially in coastal areas 
+
+**How is this made?** 
+
+The European Space Agency developed the first global land cover product for the years 2020 and 2021 at a very fine resolution of 10 meters, developed and validated based on Sentinel-1 and Sentinel-2 data. The data is organized into 11 broad land cover classes, aligned with the UN FAO’s Land Cover Classification system and the framework is aligned with the ESA’s WorldCover project. 
+
+**How should we interpret it?** 
+
+Mapping land cover is effective to look at the spatial distributions of land uses. Urbanized land may slightly differ from the WSF urbanized land due to the data coming from different sources. 
 
 **Source data citation**
 _Zanaga, Daniele, Ruben Van De Kerchove, Wanda De Keersmaecker, Niels Souverijns, Carsten Brockmann, Ralf Quast, Jan Wevers, et al. 2021. “ESA WorldCover 10 m 2021 V200.” Zenodo. https://doi.org/10.5281/zenodo.5571936._
@@ -293,21 +317,25 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Solar Atlas | --- | --- | [Solargis,World Bank](https://globalsolaratlas.info/map) | 2017 | NA | Global | 1km |
+**What is it?** 
 
-**Methodology**
+Solar availability is the measure of solar power potential in a theoretical 1 kWp photovoltaic (PV) system. Photovoltaics (PV) is the most widely applied and versatile technology for solar power. The availability of solar energy depends on site conditions. This map displays an indicative estimate of daily specific yield, that is, how much energy a hypothetical PV system would produce for per unit of capacity (kWh/kWp). Values above 4.5 are considered excellent availability, while values between 3.5 and 4.5 are moderate. 
 
-Solar electricity offers a unique opportunity to achieve long-term energy sustainability goals. Photovoltaics (PV) is the most widely applied and versatile technology for solar power. The availability of solar energy depends on site conditions. This map displays an indicative estimate of daily specific yield, that is, how much energy a hypothetical PV system would produce for per unit of capacity (kWh/kWp). Values above 4.5  are considered excellent availability, while values between 3.5 and 4.5 are moderate.
+**Why use it?** 
 
-Map data obtained from the “Global Solar Atlas 2.0, a free, web-based application is developed and operated by the company Solargis s.r.o. on behalf of the World Bank Group, utilizing Solargis data, with funding provided by the Energy Sector Management Assistance Program (ESMAP). For additional information: https://globalsolaratlas.info
-The [Global Solar Atlas](https://globalsolaratlas.info) uses generalized theoretical settings for a quick assessment of PV power potential for a selected site. An optimum tilt angle of PV modules and 100% availability (no shutdowns due to failure) are assumed.
+PV offers a unique opportunity to achieve long-term energy sustainability goals. Determining parts of a city that may be optimal for PV can optimize renewable energy integration, support energy resilience, amplify economic growth and job creation, and maximize land use for energy creation efficiently.  
 
-**Bullet notes**
-- Verify years
-- For interpretation: typically the differences within a city don't differ by very much. There are many reasons to factor into PV siting which are not included in this chart (such as?). The places with more availabiltiy in a city might have 4.5 kWh/kWp daily and the places with less have 4.3 kWh/kWp and it might make sense to site solar panels in the latter for other reasons
-- All of this is to say, typically you're not making location choices based on this map
-- We need to also include method for the graph:
-  - Solar availability differs by time of year, as there is more and less cloud cover in different months
-  - Typically solar energy is more sustainable when the solar availability is more similar year round (a ratio of high:low below 2:1 is good) as it means that most of the capacity can be used most months
+**How is this made?** 
+
+The data used in this map is derived from the "Global Solar Atlas 2.0," a free online tool developed and maintained by Solargis s.r.o. for the World Bank Group. The tool leverages Solargis data and is funded by the Energy Sector Management Assistance Program (ESMAP). 
+
+Note that The Global Solar Atlas provides a preliminary assessment of photovoltaic (PV) power potential for selected locations, based on generalized theoretical conditions. The analysis assumes an optimal tilt angle for PV modules and 100% system availability, without accounting for potential downtimes. 
+
+**How should we interpret it?** 
+
+Within a city, variations in solar availability are typically minimal, with daily yields differing only slightly—for example, 4.5 kWh/kWp in one area versus 4.3 kWh/kWp in another. Because these differences are so small, PV siting decisions should consider other factors not reflected in solar availability maps, such as shading from nearby structures, roof orientation, and ease of access for maintenance. These practical considerations often outweigh the minor variations in solar yield, meaning that the map alone should not be the primary basis for choosing solar panel locations. 
+
+Additionally, solar availability varies throughout the year due to changes in cloud cover, making it crucial to assess how consistent solar energy production can be across different months. Solar systems are more sustainable when availability is relatively stable year-round, with a high-to-low availability ratio below 2:1, as this ensures that the system operates efficiently most of the time. This consistency is a key factor in determining the overall effectiveness and sustainability of solar energy installations.
 
 **Source data citation**
 _“Global Solar Atlas.” n.d. https://globalsolaratlas.info/._
@@ -322,24 +350,31 @@ _Data obtained from the “Global Solar Atlas 2.0, a free, web-based application
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global (GL) Annual PM2.5 Grids from MODIS, MISR and SeaWiFS Aerosol Optical Depth (AOD), v4.03 (1998 – 2019) | --- | --- | [NASA SEDAC,Columbia U CIESIN](https://sedac.ciesin.columbia.edu/data/set/sdei-global-annual-gwr-pm2-5-modis-misr-seawifs-aod-v4-gl-03) | 2022 | 1998-2019 | Global | 1km |
 
-**Methodology**
+**What is it?** 
 
-The concentration of particulate matter (PM) is a key indicator of air quality since it is the most common air pollutant affecting short and long-term health. This map displays the average annual concentration (µg per m3) of ground-level fine particulate matter of 2.5 micrometers or smaller (PM2.5). 
+Air quality measures the concentration of pollutants in the air that can harm human health and the environment. In this map, it measures the ground level fine particulate matter (PM) PM2.5 particles in 2019, measured as micrograms per cubic meter. According to the WHO and the United States EPA standards, PM2.5 concentrations should not exceed between 5 µg/m^3^ or 12 µg/m^3^. 
 
-PM2.5 particles are of greater concern than PM10 particles because their small size allows them to travel deeper into the cardiopulmonary system. According to the WHO and the United States EPA standards, PM2.5 concentrations should not exceed between 5 µg/m^3^ or 12 µg/m^3^, respectively. Higher concentrations of particulate matter may also reduce the availability of solar energy.
+PM2.5 particles are those with a diameter of 2.5 micrometers or smaller which pose significant concern because their small size allows them to penetrate deep into the lungs or bloodstream. PM2.5 particles are commonly found in vehicle emissions, industrial activities, wildfires, and other sources of combustion. Other types of particulate matter, like PM10, include coarser particles like pollen, unpaved road dust, or sea salt. 
 
-PM2.5 Grids are derived using annual data from 1998-2019 represent near-surface concentrations.
+**Why use it?** 
 
-**Bullet notes**
-- Is this really 1998 to 2019?
-- Maybe acknowledge other size particulate matter
-- Name types of things that are and are not 2.5 µm or smaller (does this include exhaust, wildfire smoke, etc.)
-- Define PM10 – is this 2.5–10 µm particles?
-- Maybe also note that while the WHO standard is 5 µg/m^3^ many cities have much much higher. But we also don't want places to feel like they don't need to do anything if there at ~20 µg.m^3^
-- Acknowledge seasonality? Is this an average of all months?
-- What can be done about this?
-- What kinds of places have higher and lower? Typically coastal has lower because of wind. Do valleys have worse?
-- How does this relate to LST?
+Understanding concentration of air quality concerns in an urbanized region can influence the need for public health and environmental remediation efforts in specific neighborhoods. Monitoring air quality is crucial to promoting livability in urbanized regions. Particularly in Bangladesh: 
+
+Bangladesh is the world’s most polluted country, and PM2.5 particulates shortens the average Bangladeshi resident’s life by almost 7 years. 
+
+All 165 million Bangladeshi residents are exposed to an annual average PM 2.5 pollution level that exceeds both the WHO guideline and Bangladesh’s national standard of 15 µg/m³. 
+
+Since 1998, PM2.5 pollution has increased by 63 percent. 
+
+Particulate pollution is the second greatest threat to human health in Bangladesh, behind cardiovascular diseases. 
+
+**How is this made?** 
+
+Annual measures of air quality are done by MODIS, MISR, and SeaWiFS. The air quality is measured annually using satellite-retrieved aerosol optical depth (AOD) and accounts for daily air quality readings. Using geographically weighted regression to account for variations of data such as seasonality, the data is aggregated to a resolution of 1 km to give an annual measure of µg/m³ for the year 2019. 
+
+**How should we interpret it?** 
+
+The map displays the 1 km grid cells in measurements of µg/m³. As the Bangladesh national standard is 15 µg/m³, areas that exceed this number may require various air quality interventions. 
 
 **Source data citation**
 _Center For International Earth Science Information Network-CIESIN-Columbia University. 2022. “Global Annual PM2.5 Grids from MODIS, MISR and SeaWiFS Aerosol Optical Depth (AOD), 1998-2019, V4.GL.03.” Palisades, NY: NASA Socioeconomic Data and Applications Center (SEDAC). https://doi.org/10.7927/FX80-4N39._
@@ -352,17 +387,23 @@ _Center For International Earth Science Information Network-CIESIN-Columbia Univ
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | USGS Landsat 9 Level 2, Collection 2, Tier 1 | --- | --- | [USGS](https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature) | NA | 2021-Present | Global | 30m |
 
-**Methodology**
+**What is it?** 
 
-Temperatures in an area are affected by many factors, such as land cover, elevation, slope, and proximity to water. Higher temperatures can generate or exacerbate negative effects related to health, social equity, and economic productivity. Typically, cities demonstrate higher temperatures than vegetated areas: construction materials, such as concrete, absorb more solar radiation; less vegetation results in less evapotranspiration; and more vehicle usage and mechanical cooling generate more heat.
+Summer land surface temperature (LST) refers to the temperature of the Earth's surface as measured during the summer months. Unlike air temperature, which is typically measured at about 1.5 to 2 meters above the ground, LST represents the actual temperature of the land or ground surface itself, including surfaces like soil, vegetation, and urban infrastructure. 
 
-This map shows average surface temperatures from June through September, 2014–2023, at a 30-meter resolution. Note that it measures surface temperature rather than ambient temperature, which can differ by several degrees. Surface temperature is primarily useful for identifying hotter and cooler areas within a specific geography.
+**Why use it?** 
 
-**Bullet notes**
-- Verify years, verify months
-- How this differs from air temp (it's in the write up above but maybe expand on)
-- We often use this to write about urban heat island effect, but apparently that needs to be measured at night (because the urban heat island effect is about nighttime heat retention). So, when is this measured? and acknowledge that it's only partially useful for discussing urban heat islands
+Temperatures in an area are affected by many factors, such as land cover, elevation, slope, and proximity to water. Higher temperatures can generate or exacerbate negative effects related to health, social equity, and economic productivity. Typically, cities demonstrate higher temperatures than vegetated areas: construction materials, such as concrete, absorb more solar radiation; less vegetation results in less evapotranspiration; and more vehicle usage and mechanical cooling generate more heat. 
 
+Note that it measures surface temperature rather than ambient temperature, which can differ by several degrees. Surface temperature is primarily useful for identifying hotter and cooler areas within a specific geography. 
+
+**How is this made?** 
+
+Data on land surface temperature is taken from June through September in 2014 to 2023 and the average value was extracted for every grid cell at a resolution of 30 meters. The product is generated from Landsat collection 2 Level 1 thermal infrared bands. 
+
+**How should we interpret it?** 
+
+LST is a great way to measure the impacts of human thermal comfort and heat stress. While LST is a good indicator of surface heat, it does not necessarily indicate other factors like humidity, wind, or direct sunlight. Moreover, LST may often get mistaken for measuring urban heat island effect, but it does not since urban heat island measures nighttime heat retention. However, it can give a general overview of hotter and cooler areas within a specific geography. 
 **Source data citation**
 _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 Landsat 8-9 OLI (Operational Land Imager) and TIRS (Thermal Infrared Sensor) Level-2 Science Products.” U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6._
 
@@ -689,12 +730,29 @@ _Luijendijk, Arjen, Gerben Hagenaars, Roshanka Ranasinghe, Fedor Baart, Gennadii
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Forest And Buildings removed Copernicus DEM | Elevation | Meters above sea level | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
 
-**Methodology**
+**What is it?** 
 
-Elevation informs an area's vulnerability to many natural disasters. The height at which infrastructure, resources, and communities sit relative to normal water levels and tides, flood waters, and storm surges and waves informs their exposure. Elevation information is critical for communities to anticipate the impacts of disasters and to prepare resilient and cost-effective response and redevelopment strategies.
+Elevation is a measure of how many meters above sea level an area is. Elevation informs an area's vulnerability to many natural disasters. 
 
-**Bullet notes**
-- Are we using FABDEM or USGS EROS?
+**Why use it?** 
+
+The height at which infrastructure, resources, and communities sit relative to normal water levels and tides, flood waters, and storm surges and waves informs their exposure. Elevation information is critical for communities to anticipate the impacts of disasters and to prepare resilient and cost-effective response and redevelopment strategies. 
+
+Much of Bangladesh is a low-lying delta with elevations ranging from just a few meters above sea level to below sea level in some areas. This makes it extremely vulnerable to flooding, especially during monsoon season. 
+
+The country is prone to severe cyclones and storm surges, exacerbated by its low elevation. These events can cause disruption to services and destroy critical infrastructure. 
+
+Many urban communities lie on the coast, which can be only a few meters above sea level or even below sea level, exposing highly dense populations to major climactic threats. 
+
+Riverbank erosion and sediment deposition are common problems in Bangladesh. The elevation of land can change rapidly due to sediment buildup or erosion, which can undermine infrastructure and lead to the loss of valuable land. 
+
+**How is this made?** 
+
+Elevation data comes from Fathom's FABDEM module as well as local terrain data, creating a blended digital terrain model. The combination of FABDEM data with available LiDAR data, Fathom has elevation coverage of the entire globe at a 30-meter resolution (with finer resolution in areas with more enhanced existing data). The data is provided as meters above sea level, which is then further categorized into various increments of 160-180 meters. 
+
+**How should we interpret it?** 
+
+Elevation data has critical implications for resilience planning, disaster management and resource allocation. Low-lying areas closer to sea level, especially coastal areas, should be further analyzed to see the resilience of the infrastructure, withstanding disaster intervention programs, and other adaptive strategies to circumvent risks associated with flooding. 
 
 **Source data citation**
 _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
@@ -707,11 +765,23 @@ _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Forest And Buildings removed Copernicus DEM | --- | --- | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
 
-**Methodology**
+**What is it?** 
 
-Slope refers to the percentage change in elevation over a certain distance. In hilly or mountainous areas, floods can occur within minutes after heavy rains, while in flat areas, floodwaters can remain for days. Considering the slope of land is important in reducing construction costs, extending services and public facilities, minimizing the risks of hazards like flooding and landslides, and mitigating the impacts of development on natural resources.
+Slope refers to the percentage change in elevation over a certain distance. In hilly or mountainous areas, floods can occur within minutes after heavy rains, while in flat areas, floodwaters can remain for days. 
 
-- Maybe also add in ease of access and transit
+**Why use it?** 
+
+Considering the slope of land is important in reducing construction costs, extending services and public facilities, minimizing the risks of hazards like flooding and landslides, and mitigating the impacts of development on natural resources. 
+
+In Bangladesh, the lack of changing slope and the majority of the land cover being low-lying poses significant risks related to flooding, drainage and water management, agriculture, and infrastructure design. Without natural drainage slopes, water accumulation can increase flood risks. This can also lead to disparate impacts on drainage and irrigation on agricultural lands, causing issues such as waterlogging and salinization, which may impact crop yield outputs. Moreover, there are current capacity constraints on existing infrastructure 
+
+**How is this made?** 
+
+Leverages same data suite and methods as Elevation 
+
+**How should we interpret it?** 
+
+Similarly to elevation, slope has significant implications toward management of resilience and infrastructure in a region. Areas with small slopes risk more prolonged and intense flooding events, slower water flow and poor drainage, widespread erosion, and sediment disposition. Areas with large slopes risk rapid erosion and impediment of infrastructural and built environment development. Moreover, high slopes can diminish transit and general accessibility of a region. 
 
 **Source data citation**
 _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
