@@ -29,18 +29,23 @@ Thomas Brinkhoff: City Population, http://www.citypopulation.de (or the URL of t
 | City Population        | Population count | People | [Thomas Brinkhoff](http://www.citypopulation.de) | On-going | 1970-2024 | Global | Administration-level |
 | WorldPop | Population density | People per 10,000 square meters | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100 meters |
 
-**Methodology**
+**What is it?** 
 
-Density is calculated using the most recent census population recorded and the official land area occupied by the city, and is an important measure of how cities function. Higher population density enables governments to more easily deliver essential infrastructure and services in urban areas at relatively low cost per capita. However, such benefits do not materialize automatically or inevitably. Whether a city's population dynamics pose challenges or offer opportunities typically depends on the policies in play.
+Population density measures the number of people that live within a designated area of measurement using most recent census data. Population density helps identify areas that may be urban cores, suburban areas, and underpopulated regions. 
 
-Populations and areas are from CityPopulation.de. Note that the extents used by CityPopulation.de may differ from the AOIs used by the City Scans.
+**Why use it?** 
 
-This map estimates population numbers per 10,000 m^2^ grid cell. It provides a more consistent representation of population distributions across different landscapes than administrative unit counts. Knowing where people are is critical for impact assessments and intervention plans, especially those focused on service delivery, food security, climate change, network systems and natural disasters.
+Population density often has extensive resource allocation and urban growth implications. Areas of high population density often denote a need for robust infrastructure, public service distribution, and transportation planning, among others. Moreover, higher population density enables governments to deliver essential services at a lower cost per capita. Locating areas of increased population density can allow policy makers and planners to make informed choices about zoning, urban expansion, and areas of commercial or residential development.  
 
-**Bullet notes**
-- Add in that denser areas also mean more people are exposed to any local hazards
-- There may also be instances where density makes services harder to administer?
-- Because of how the WorldPop data uses census counts to "correct" population density, sometimes there are stark lines where density changes within a city. Often these are the result of the aggregation process and don't mean that density is way higher on one side of the line than the other (We should include the "correction" method in the methodoloy/"how is this made?" and then include the comment about the stark line in the "how to interpret / limitations section)
+Moreover, areas of increased population density expose more people to local hazards. With more local governments concentrating on resilience planning, population density can indicate areas with greater risk of environmental stress and vulnerability due to higher concentrations of people. 
+
+**How is this made?** 
+
+Population counts are taken from updated census information and aggregated into a consistent unit of measurement. In this map, it is estimated population numbers per 10,000 m^2 grid cell. Knowing general distribution patterns of people is critical for service delivery, impact assessments, and intervention plans. 
+
+**How should we interpret it?** 
+
+High population density will often indicate economic centers and highly urbanized residential neighborhoods while lower population density indicates more suburban residential and underdeveloped regions. However, given the data's resolution and lack of intimate knowledge of specific neighborhood dynamics, population density provides a high-level overview of population trends in a region. 
 
 **Source data citation**
 
