@@ -471,7 +471,7 @@ OpenStreetMap data may not include all facilities.
 | Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
 | OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
 
-#### Methodology
+**Methodology**
 
 ​Many urban areas experience both fluvial and pluvial floods; places near rivers are preferred settlement areas, and a predominantly sealed urban surface prevents water infiltration, facilitating surface inundation. This problem is exacerbated in cities with insufficient or non-existent sewer systems.
 
@@ -496,7 +496,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 ​The placement of assets in low-lying urban areas close to rivers has significantly intensified cities’ sensitivity to river floods.
 
@@ -516,7 +516,7 @@ _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 Tarmacked and paved surfaces, which limit water infiltration and increase the speed and amount of water running off the ground, lead to rainwater flooding in urban areas. This phenomenon is exacerbated by the alteration of natural drainage routes, resulting in reduced urban capacity for excess water.
 
@@ -544,7 +544,7 @@ Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom datas
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 Intense rainfall in urban areas can generate both pluvial flooding due to the limited capacity of drainage systems, as well as fluvial flooding caused by deluges from river channels. The concurrence of pluvial, fluvial and coastal flooding often aggravates the damage potential they individually produce.
 
@@ -562,7 +562,7 @@ _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
 | WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
 
-#### Methodology
+**Methodology**
 
 Human settlements along streams and river basins are highly vulnerable to the flow of water. People are particularly sensitive to flooding in cases where population density is high, zoning regulations are absent or not enforced, flood controls are weak, and emergency response infrastructure and early warning systems are lacking.
 
@@ -582,7 +582,7 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
 | WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
 
-#### Methodology
+**Methodology**
 
 One consequence of increased population density in cities is an increase in impermeable surfaces, which leads to an increase in storm-water runoff.
 
@@ -611,7 +611,7 @@ Map data from WorldPop and Fathom. See Data Notes for more on the Fathom dataset
 | Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
 | WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
 
-#### Methodology
+**Methodology**
 
 When populations are exposed, vulnerable, dense, and ill-prepared, the effects of climate change on them are exacerbated along with the increased intensity and frequency of harmful flood events.
 
@@ -626,7 +626,7 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 
 ### Sea Level Rise
 
-#### Methodology
+**Methodology**
 
 In urban settings along coastlines, rising seas often exacerbate flooding, shoreline erosion, and hazards from storms. Higher sea levels mean that storm events, such as tsunamis, can be even more devastating as the baseline sea level is already higher. Climate change has been accelerating a rise in global sea levels, leading to ocean intrusion on land and aggravated coastal flood risk.
 
@@ -644,7 +644,7 @@ SSP2-4.5 and SSP5-8.5 are each projected scenarios of climate change. SSP2-4.5 r
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Long-term Shoreline Changes (1984-2016) | --- | --- | [NA](https://aqua-monitor.appspot.com/?datasets=shoreline) | 2018 | 1984-2016 | Global | 500m |
 
-#### Methodology
+**Methodology**
 
 Coastal erosion refers to the loss or displacement of land along coastlines, owing to the action of waves, currents, tides, wind, or other forces, including human intervention. Abrupt changes in weather, sea level, salinity, or tides can result in the loss of vegetation that protects against erosive action. Erosion can be slowed by hard and soft infrastructure interventions, though in severe cases, it may require retreat.
 
@@ -662,11 +662,11 @@ _Luijendijk, Arjen, Gerben Hagenaars, Roshanka Ranasinghe, Fedor Baart, Gennadii
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Forest And Buildings removed Copernicus DEM | Elevation | Meters above sea level | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 Elevation informs an area's vulnerability to many natural disasters. The height at which infrastructure, resources, and communities sit relative to normal water levels and tides, flood waters, and storm surges and waves informs their exposure. Elevation information is critical for communities to anticipate the impacts of disasters and to prepare resilient and cost-effective response and redevelopment strategies.
 
-### Bullet notes
+**Bullet notes**
 - Are we using FABDEM or USGS EROS?
 
 **Source data citation**
@@ -680,7 +680,7 @@ _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Forest And Buildings removed Copernicus DEM | --- | --- | [Fathom](https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn) | 2023 | NA | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 Slope refers to the percentage change in elevation over a certain distance. In hilly or mountainous areas, floods can occur within minutes after heavy rains, while in flat areas, floodwaters can remain for days. Considering the slope of land is important in reducing construction costs, extending services and public facilities, minimizing the risks of hazards like flooding and landslides, and mitigating the impacts of development on natural resources.
 
@@ -697,7 +697,7 @@ _“FABDEM.” n.d. Fathom. https://www.fathom.global/product/fabdem/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Landslide Model | --- | --- | [NASA Goddard](https://gpm.nasa.gov/applications/global-landslide-model) | 2020 | NA | Global | 1km |
 
-#### Methodology
+**Methodology**
 
 This indicator refers to the likelihood that a landslide will occur in a particular area based on local terrain conditions. It shows the degree to which a terrain can be affected by slope movements, i.e., an estimate of “where” landslides are likely to occur. Susceptibility does not, however, consider the temporal probability of failure (i.e., when or how frequently landslides occur), nor the magnitude of the expected landslide (i.e., how large or destructive the failure will be). ​
 
@@ -710,7 +710,7 @@ _Stanley, Thomas, and Dalia B. Kirschbaum. 2017. “A Heuristic Approach to Glob
 
 ### Earthquake Events
 
-#### Methodology
+**Methodology**
 
 **Source data citation**
 
@@ -726,7 +726,7 @@ Note that the cited damage level is for the earthquake overall, not necessarily 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global liquefaction susceptibility map | --- | --- | [NA](https://zenodo.org/record/2583746) | 2019 | NA | Global | 1km |
 
-#### Methodology
+**Methodology**
 
 While all of the city has the same likelihood of seismic activity, areas within a city will typically have differing levels of vulnerability, due to factors such as soil and building construction. Liquefaction is a phenomenon where loosely packed or waterlogged sediments, particularly beneath buildings and under structures, lose their strength in response to strong ground shaking. Liquefaction in the event of an earthquake can cause increased damages.
 
@@ -734,7 +734,7 @@ This map calculates the likelihood of liquefaction using a combination of indica
 
 footnote: Map data from Zorn & Koks, 2019.
 
-### Bullet notes
+**Bullet notes**
 - Note that liquefaction susceptibility can be high while the likelihood of seismic activity is low. Liquefaction susceptibility is the susceptibility in the case of a =n earthquake.
 
 **Source data citation**
@@ -750,7 +750,7 @@ _Zorn, Conrad, and Elco Koks. 2019. “Global Liquefaction Susceptibility Map.�
 
 *Note that we are now using the 2023 version as opposed to the 2018 version so we need to update the resolution and maybe other aspects*
 
-#### Methodology
+**Methodology**
 
 This map depicts the geographic distribution of the Peak Ground Acceleration (PGA) with a 10% probability of being exceeded in 50 years, computed for reference rock conditions (shear wave velocity of 760-800 m/s). Seismic risk in cities has increased mainly due to urbanization, poor land-use planning and construction, inadequate infrastructure and services, and environmental degradation. Urban risk predictions and expected losses from major earthquakes in the future justify proactive risk mitigation activities.
 
@@ -767,7 +767,7 @@ _Pagani, Marco, Julio García-Pelaez, Robin Gee, Kendra Johnson, Valerio Poggi, 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Earthquake Model (GEM) Seismic Risk Map | --- | --- | [Global Earthquake Model](https://maps.openquake.org/map/global-seismic-risk-map/) | 2023 | NA | Global | Hexagonal grid of 0.30 x 0.34 decimal degrees (approximately 1,000 km2 at the equator) |
 
-#### Methodology
+**Methodology**
 
 This map indicates the geographic distribution of average annual loss (AAL) of built-up area due to ground shaking in the residential, commercial, and industrial building stock, considering contents, structural, and non-structural components. It does not consider the effects of tsunamis, liquefaction, landslides, and fires following earthquakes. The loss estimates are from direct physical damage to buildings due to shaking, and thus damage to infrastructure or indirect losses due to business interruption are not included. Seismic risk in cities has increased mainly due to urbanization, poor land-use planning and construction, inadequate infrastructure and services, and environmental degradation. Urban risk predictions and expected losses from major earthquakes in the future justify proactive risk mitigation activities.
 
@@ -786,7 +786,7 @@ _V Silva, D Amo-Oduro, A Calderon, J Dabbeek, V Despotaki, L Martins, A Rao, M S
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+**Methodology**
 
 This layer visualizes an approximation of road network criticality. It highlights segments within a road network that, if blocked due to flooding or other hazards, would cause a high degree of disruption to travel across the city. Segments in red are the most critical for the overall connectivity of the city.
 
@@ -803,7 +803,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 ### Burnable
 
-#### Methodology
+**Methodology**
 This layer visualizes the burnability factor of each land cover classification, based on assigning a binned weighting factor to represent burnability of each land classification. As per Four Twenty Seven’s research and Gannon and Steinberg’s (2021) research, global trends in historical wildfire  intensity and occurrence of wildfire in each land cover classification is converted into a single burnability factor. 
 
 footnote: © ESA Land Cover CCI 2020/ Gannon et.al 2021
@@ -815,7 +815,7 @@ footnote: © ESA Land Cover CCI 2020/ Gannon et.al 2021
 
 ### Drought
 
-#### Methodology
+**Methodology**
 
 The Normalized Difference Moisture Index (NDMI) detects moisture content in vegetation, and is an indicator of water stress in crops. It is also used to identify vegetation in dry areas with an increased risk of combustion. This map computes NDMI over the June to September 2014-2023
 
@@ -832,7 +832,7 @@ footnote: © ESA Land Cover CCI 2020 / Contains modified Copernicus Sentinel dat
 
 ### Burnt Area
 
-#### Methodology
+**Methodology**
 
 Map data from Zorn & Koks, 2019. ???
 
@@ -847,11 +847,11 @@ Map data from Zorn & Koks, 2019. ???
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Fire WEather Database | Fire Weather Index | - | NASA | 2015 | 1990-Present | Global | 0.5° latitude by 2/3° longitude |
 
-#### What is this?
+**What is this?**
 
 The Fire Weather Index (FWI) measures the potential for wildfire in an area at a given time, by combining measures of moisture, built-up area, and ignition spread. Areas with a higher index have a higher potential for wildfire, though the specific relationship between FWI and fire danger is highly localized; therefore values representing high fire potential must be determined locally.
 
-#### Why use it?
+**Why use it?**
 
 Around the world, wildfires are becoming increasingly frequent and devastating due to climatic and anthropogenic drivers. Increased temperature resulting from climate change may lead to an increase in wildfire frequency and total burned area, and fire frequencies under expected conditions by 2050 are projected to increase by approximately 27% globally compared to 2000 levels.
 
@@ -859,7 +859,7 @@ In Bangladesh, trends like shifting cultivation (“slash and burn”) and grazi
 
 footnote: Farukh, Murad A., Md A. Islam, and Hiroshi Hayasaka. 2023. “Wildland Fires in the Subtropical Hill Forests of Southeastern Bangladesh.” Atmosphere 14 (1): 97. https://doi.org/10.3390/atmos14010097.
 
-#### How is this made?
+**How is this made?**
 
 The FWI originated from the Canadian Forest Fire Weather Index System, and our data source, the Global Fire WEather Database (GFWED), built upon this System to create a global FWI dataset. The FWI System includes three fire behavior indices that reflect the behavior of a fire if it were to start. The Initial Spread Index (ISI) represents the ability of a fire to spread immediately after ignition, with values greater than 15 considered extreme. The Buildup Index (BUI) represents the total fuel available to a fire, with values greater than 90 considered extreme. The Fire Weather Index (FWI) combines the ISI and BUI to provide an overall rating of fireline intensity in a reference fuel type and level terrain, with values greater than 30 considered extreme.
 
@@ -867,7 +867,7 @@ When we evaluate wildfire risk, we should be concerned about extreme values, ins
 
 footnote: Field, R. D., A. C. Spessa, N. A. Aziz, A. Camia, A. Cantin, R. Carr, W. J. de Groot, et al. 2015. “Development of a Global Fire Weather Database.” Natural Hazards and Earth System Sciences 15 (6): 1407–23. https://doi.org/10.5194/nhess-15-1407-2015.
 
-#### How should we interpret it?
+**How should we interpret it?**
 
 FWI values must be compared locally: months with higher FWI values represent periods when wildfire risks are relatively high. However, there are a few caveats when interpreting FWI:
 
@@ -887,13 +887,13 @@ Field, R. D., A. C. Spessa, N. A. Aziz, A. Camia, A. Cantin, R. Carr, W. J. de G
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | TRMM LIS Very High Resolution Climatology (VHRC) | Flash Rate Density | fl km<sup>–2</sup> yr<sup>–1</sup> | NASA | 2016 | 1998-2013 | Global | 0.1° (approx. 11km at the equator) |
 
-#### What is this?
+**What is this?**
 
 The lightning flash rate density here refers to the mean annual flash rate density, which is the total lightning flashes per year per square kilometer. It comes from a NASA dataset called the LIS 0.1 Degree Very High Resolution Gridded Lightning Full Climatology (VHRFC) dataset, which measures the distribution and variability of total lightning occurring in the Earth's tropical and subtropical regions.
 
 footnote: “LIS 0.1 DEGREE VERY HIGH RESOLUTION GRIDDED LIGHTNING FULL CLIMATOLOGY (VHRFC) V1.” n.d. NASA. https://cmr.earthdata.nasa.gov/search/concepts/C1979883245-GHRC_DAAC.html.
 
-#### Why use it?
+**Why use it?**
 
 - This information can be used for severe storm detection and analysis, which can help cities prepare for and prevent potential lightning damages.
 - The Khasi Hills, on the border between India and Bangladesh, is one of the lightning hotspots in Asia.
@@ -903,14 +903,14 @@ footnote: “LIS 0.1 DEGREE VERY HIGH RESOLUTION GRIDDED LIGHTNING FULL CLIMATOL
 footnote: Albrecht, Rachel I., Steven J. Goodman, Dennis E. Buechler, Richard J. Blakeslee, and Hugh J. Christian. 2016. “Where Are the Lightning Hotspots on Earth?,” November. https://doi.org/10.1175/BAMS-D-14-00193.1.
 footnote: “Bangladesh: Climate Change Is Increasing Lightning Deaths.” 2024. PreventionWeb. January 26, 2024. https://www.preventionweb.net/news/climate-change-increasing-lightning-deaths-bangladesh.
 
-#### How is this made?
+**How is this made?**
 
 - The lightning flash measurements are taken by the Lightning Imaging Sensor (LIS) instrument on board the NASA Tropical Rainfall Measuring Mission (TRMM) launched in November 1997. It is designed to detect lightning from space during both day and night with storm-scale resolution. The LIS was powered off and the TRMM mission ended data collection on 8 April 2015, terminating a mission lasting a total of 17+ years.
 - TRMM started its descending path to decommissioning in 2014 with several instrument outages during the period, which the dataset authors expect could introduce uncertainties on the lightning data. Therefore, 2014 and 2015 data were not included in the dataset.
 
 footnote: Albrecht, Rachel I., Steven J. Goodman, Dennis E. Buechler, Richard J. Blakeslee, and Hugh J. Christian. 2016. “Where Are the Lightning Hotspots on Earth?,” November. https://doi.org/10.1175/BAMS-D-14-00193.1.
 
-#### How should we interpret it?
+**How should we interpret it?**
 
 The number of lightning flashes is only one factor in the fatalities caused by lightnings. The majority of victims of lightning are farmers, who are vulnerable to the elements as they work the fields through the rainy monsoon months in the spring and summer. Therefore, higher lightning flash rate density does not necessarily mean higher fatality rates. The vulnerability of the local population—especially outdoor workers during monsoons—plays a big part as well.
 
@@ -920,7 +920,7 @@ footnote: Vaidyanathan, Rajini. 2023. “Bangladesh Sees Dramatic Rise in Lightn
 
 ### Climate Projections Overview
 
-##### What is this, and how is this made?
+**What is this, and how is this made?**
 
 Climate projection models are tools that scientists use to predict how the Earth's climate might change in the future. These models simulate the interactions between the atmosphere, oceans, land, and ice, taking into account factors like greenhouse gas emissions and natural climate processes. By running these models under different scenarios, scientists can estimate potential changes in temperature, precipitation, sea level, and other climate-related factors over time. This helps us understand and prepare for future climate conditions.
 
@@ -932,13 +932,13 @@ Moreover, SSP scenarios, or Shared Socioeconomic Pathways, are a set of narrativ
 
 To disentangle the deep uncertainties embedded in climate models and to effectively inform decision-making on adaptation strategies, this analysis presents climate projections for X Shared Socioeconomic Pathways (SSPs): [TBD], each with its corresponding levels of designated Radiative Forcing (W/m2) by 2100 (radiative forcing is a measure of how much the Earth's energy balance is changed by factors like greenhouse gases, aerosols, or changes in solar energy).
 
-##### Why use it?
+**Why use it?**
 
 Bangladesh is particularly vulnerable to climate change due to its low-lying geography, dense population, and reliance on agriculture. The country faces increased risks of severe flooding, stronger cyclones, rising sea levels, and more intense heatwaves. These changes threaten homes, crops, and livelihoods, especially in coastal and rural areas. Climate change also exacerbates existing challenges like poverty and food security, making it crucial for Bangladesh to prepare and adapt to these growing threats.
 
 The climate projections can help predict future risks like flooding, heatwaves, and sea-level rise. By understanding these potential changes, cities can make better decisions to protect communities, infrastructure, and livelihoods, ensuring a safer and more resilient future for the residents.
 
-##### How should we interpret it?
+**How should we interpret it?**
 
 Climate model projections are valuable tools for understanding how climate change could impact cities, but they come with some caveats. These models are based on assumptions and scenarios that may not perfectly predict the future, so there's some uncertainty in the results. They also operate on large scales, so local factors unique to a city might not be fully captured. To help overcome some of the limitations, we include more detailed versions of the climate projection graphs that paint a fuller picture of the full range of model predictions, so that cities have a more comprehensive understanding of the potential hazards they might confront in the upcoming decades. Whenever possible, the climate projections should be used alongside other local data and expert advice when planning for climate impacts.
 
@@ -948,11 +948,11 @@ footnote: CCKP Metadata.
 
 #### Mean temperature and maximum of daily max-temperature
 
-##### What is this?
+**What is this?**
 
 Mean temperature refers the average mean temperature over a year. The daily max-temperature refers to the maximum single day maximum temperature over a year.
 
-##### Why use it?
+**Why use it?**
 
 Temperature increases of up to 1.5 degrees could lead to a variety of consequences with regards to health, productivity, and natural hazards. For urban residents, higher temperatures could mean more incidents of heat-related illnesses, such as heat exhaustion, heat stroke, cardiovascular and kidney diseases, and even death. Rising temperatures could also worsen air pollution by increasing ground-level ozone smog, which is created when pollution from cars, factories, and other sources reacts to sunlight and heat. Furthermore, warmer temperatures could be linked to projected precipitation increase because the Clausius-Clapeyron-Relationship dictates that for every 1ºC of increased air temperature, that air’s potential to carry moisture increases by 7%. Thus, the warmer the air, the more moisture it “can” carry, and therefore if rain were to form, much more water could be tapped into. 
 
@@ -960,11 +960,11 @@ Importantly, mean temperature statistics do not necessarily capture seasonal dif
 
 #### Hot days and tropical nights
 
-##### What is this?
+**What is this?**
 
 The radial bar chart indicating the hot day/tropical night risk category of each month. The risk classes are: 0 - no condition met, 1 - 30°C days and 20°C nights, 2 - 35°C days and 23°C nights, 3 - 40°C days and 26°C nights, and 4 - 45°C days and 29°C nights.
 
-##### Why use it?
+**Why use it?**
 
 More frequent hot days can lead to heat stress, increased health risks, and higher energy demand for cooling. Understanding future trends helps cities plan for heatwaves and protect vulnerable populations.
 
@@ -972,41 +972,41 @@ An increase in tropical nights (nights that remain uncomfortably warm) can disru
 
 #### Warm Spell Duration Index
 
-##### What is this?
+**What is this?**
 
 Warm Spell Duration Index (WSDI) is the total number of days in a year that are part of a heatwave of 6 days or longer, when the daily maximum temperature is higher than in 90% of days in the reference period 1995-2014.
 
-##### Why use it?
+**Why use it?**
 
 WSDI is an important measure of heatwaves, an increasingly common phenomenon in Bangladesh and around the world. Heatwaves not only pose a direct threat to urban areas by harming residents and industries, especially vulnerable populations, but also jeopardize people’s basic needs by undermining agricultural productivity and water supply in more rural areas, resulting in ripple effects like accelerating migration to urban areas and intensifying resource shortage.
 
 #### Cold Spell Duration Index
 
-##### What is this?
+**What is this?**
 
 Cold Spell Duration Index (CSDI) is the total number of days in a year that are part of a cold spell of 6 days or longer, when the daily minimum temperature is lower than in 90% of days in the reference period 1995-2014.
 
-##### Why use it?
+**Why use it?**
 
 Longer cold spells can increase the risk of cold-related illnesses and mortality, especially for vulnerable populations like the elderly and those with pre-existing health conditions. Cold spells can also lead to infrastructure issues, damage crops, and affect food supply and livelihoods.
 
 #### Days with precipitation >20mm and >50mm
 
-##### What is this?
+**What is this?**
 
 These indicators refer to the average count of days in a year with at least 20mm and 50mm of precipitation.
 
-##### Why use it?
+**Why use it?**
 
 The threshold for heavy precipitation can vary depending on local conditions and the specific impacts being assessed, but 50 millimeters is generally a good benchmark for significant rainfall events that can lead to flooding and other impacts in Bangladesh. As climate impacts are often convoluted and non-linear, it is difficult to speculate the reasons or driving forces behind the projection results. More detailed or localized assessments and modeling would be needed to understand, for example, the reason why precipitation increases in one scenario and decreases in another.
 
 #### Annual precipitation amount during wettest days
 
-##### What is this?
+**What is this?**
 
 This indicator refers to the annual sum of precipitation when the daily precipitation rate exceeds the local 95th percentile of daily precipitation intensity. In other words, it is the total precipitation amount on the 5% wettest days of a year.
 
-##### Why use it?
+**Why use it?**
 
 Bangladesh has been significantly affected by extreme precipitation, leading to frequent and severe flooding, particularly during the monsoon season. However, it is important to understand not just the fact that precipitation patterns could change due to climate change, but also how much they might change, so that cities can design adaptive strategies at the right scale.
 
@@ -1014,10 +1014,10 @@ Moreover, although weather patterns are becoming more erratic globally, the loca
 
 #### Change in annual exceedance probability of largest 5-day cumulative precipitation
 
-##### What is this?
+**What is this?**
 
 Extreme precipitation events are often characterized by return periods: for example, an event with a 20-year return period has a 5% probability of occurring in any given year. In simple terms, this indicator describes how much more likely an extreme precipitation event of a certain return is expected to occur in the future. For instance, if a 50-year rainfall event today is projected to become a 25-year event in 2100, the change in annual exceedance probability is 2, because it will be twice as likely to occur.
 
-##### Why use it?
+**Why use it?**
 
 When it comes to precipitation impacts, the extreme events often cause much more harm than the aggregate precipitation amount. In Bangladesh, in particular, extreme rainfalls during monsoon seasons frequently displace communities, strain infrastructure, and exacerbate existing vulnerabilities in the population. As climate change make extreme events more likely to occur in certain places, it is critical to update the expectation for these “rare” events and prepare early warning systems and emergency responses adequately.
