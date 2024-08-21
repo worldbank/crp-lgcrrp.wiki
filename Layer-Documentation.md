@@ -918,7 +918,7 @@ footnote: Vaidyanathan, Rajini. 2023. “Bangladesh Sees Dramatic Rise in Lightn
 
 --------
 
-### Climate Projections Overview
+## Climate Projections Overview
 
 **What is this, and how is this made?**
 
@@ -946,7 +946,9 @@ This analysis focuses on indicators related to temperature and precipitation to 
 
 footnote: CCKP Metadata.
 
-#### Mean temperature and maximum of daily max-temperature
+--------
+
+### Mean temperature and maximum of daily max-temperature
 
 **What is this?**
 
@@ -958,7 +960,7 @@ Temperature increases of up to 1.5 degrees could lead to a variety of consequenc
 
 Importantly, mean temperature statistics do not necessarily capture seasonal differences or extreme scenarios. The rise in summer temperatures could exceed the projected average increase, exacerbating or prolonging severe weather conditions that pose a significant threat to people’s lives and livelihoods.
 
-#### Hot days and tropical nights
+### Hot days and tropical nights
 
 **What is this?**
 
@@ -970,7 +972,7 @@ More frequent hot days can lead to heat stress, increased health risks, and high
 
 An increase in tropical nights (nights that remain uncomfortably warm) can disrupt sleep and exacerbate health issues. It can also strain energy resources as people use more cooling at night.
 
-#### Warm Spell Duration Index
+### Warm Spell Duration Index
 
 **What is this?**
 
@@ -980,7 +982,7 @@ Warm Spell Duration Index (WSDI) is the total number of days in a year that are 
 
 WSDI is an important measure of heatwaves, an increasingly common phenomenon in Bangladesh and around the world. Heatwaves not only pose a direct threat to urban areas by harming residents and industries, especially vulnerable populations, but also jeopardize people’s basic needs by undermining agricultural productivity and water supply in more rural areas, resulting in ripple effects like accelerating migration to urban areas and intensifying resource shortage.
 
-#### Cold Spell Duration Index
+### Cold Spell Duration Index
 
 **What is this?**
 
@@ -990,7 +992,7 @@ Cold Spell Duration Index (CSDI) is the total number of days in a year that are 
 
 Longer cold spells can increase the risk of cold-related illnesses and mortality, especially for vulnerable populations like the elderly and those with pre-existing health conditions. Cold spells can also lead to infrastructure issues, damage crops, and affect food supply and livelihoods.
 
-#### Days with precipitation >20mm and >50mm
+### Days with precipitation >20mm and >50mm
 
 **What is this?**
 
@@ -1000,7 +1002,7 @@ These indicators refer to the average count of days in a year with at least 20mm
 
 The threshold for heavy precipitation can vary depending on local conditions and the specific impacts being assessed, but 50 millimeters is generally a good benchmark for significant rainfall events that can lead to flooding and other impacts in Bangladesh. As climate impacts are often convoluted and non-linear, it is difficult to speculate the reasons or driving forces behind the projection results. More detailed or localized assessments and modeling would be needed to understand, for example, the reason why precipitation increases in one scenario and decreases in another.
 
-#### Annual precipitation amount during wettest days
+### Annual precipitation amount during wettest days
 
 **What is this?**
 
@@ -1012,7 +1014,7 @@ Bangladesh has been significantly affected by extreme precipitation, leading to 
 
 Moreover, although weather patterns are becoming more erratic globally, the local climate impacts can be less straightforward. Therefore, extreme precipitation projections can play a crucial role in assessing future risks on the city level.
 
-#### Change in annual exceedance probability of largest 5-day cumulative precipitation
+### Change in annual exceedance probability of largest 5-day cumulative precipitation
 
 **What is this?**
 
