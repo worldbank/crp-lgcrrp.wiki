@@ -29,7 +29,7 @@ Thomas Brinkhoff: City Population, http://www.citypopulation.de (or the URL of t
 | City Population        | Population count | People | [Thomas Brinkhoff](http://www.citypopulation.de) | On-going | 1970-2024 | Global | Administration-level |
 | WorldPop | Population density | People per 10,000 square meters | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100 meters |
 
-#### Methodology
+**Methodology**
 
 Density is calculated using the most recent census population recorded and the official land area occupied by the city, and is an important measure of how cities function. Higher population density enables governments to more easily deliver essential infrastructure and services in urban areas at relatively low cost per capita. However, such benefits do not materialize automatically or inevitably. Whether a city's population dynamics pose challenges or offer opportunities typically depends on the policies in play.
 
@@ -37,7 +37,7 @@ Populations and areas are from CityPopulation.de. Note that the extents used by 
 
 This map estimates population numbers per 10,000 m^2^ grid cell. It provides a more consistent representation of population distributions across different landscapes than administrative unit counts. Knowing where people are is critical for impact assessments and intervention plans, especially those focused on service delivery, food security, climate change, network systems and natural disasters.
 
-#### Bullet notes
+**Bullet notes
 - Add in that denser areas also mean more people are exposed to any local hazards
 - There may also be instances where density makes services harder to administer?
 - Because of how the WorldPop data uses census counts to "correct" population density, sometimes there are stark lines where density changes within a city. Often these are the result of the aggregation process and don't mean that density is way higher on one side of the line than the other (We should include the "correction" method in the methodoloy/"how is this made?" and then include the comment about the stark line in the "how to interpret / limitations section)
@@ -54,7 +54,7 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | WorldPop | Population count, by age and sex | People | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
 
-#### Methodology
+**Methodology**
 
 This column chart classifies the city's population according to age group, forming the basis of population projections. Populations vary significantly in their proportions of young and old people, with growing populations generally appearing younger, and declining or slowly growing populations generally appearing older.
 
@@ -72,11 +72,11 @@ _Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Relative Wealth Index | --- | --- | [Data for Good at Meta](https://data.humdata.org/dataset/relative-wealth-index) | 2021 | 2021 | 93 low and middle-income countries | 2400m |
 
-#### Methodology
+**Methodology**
 
 This map shows micro-estimates of wealth and poverty relative to the whole country that cover the populated surface at a 2.4 km^2^ resolution. Many critical policy decisions, from strategic investments to the allocation of humanitarian aid, rely on data about the geographic distribution of wealth and poverty.
 
-#### Bullet notes
+**Bullet notes**
 - This comes from Meta
 - It uses network data and cellular device movement (verify)
 - Algorithm is proprietary
@@ -99,11 +99,11 @@ _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. �
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
 
-#### Methodology
+**Methodology**
 
 This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity: where there is more artificial light, there is generally more commercial activity. VIIRS observations are made fairly late at night, as its satellites cross the equator at around 1:30 local time; thus, the observed lights are typically street lights and nights which are left lit all night long. The correlation of nighttime light and economic activity is strongest for urban areas; it is less relevant in agricultural areas and areas with very low population density.
 
-### Bullet notes
+**Bullet notes**
 - Emphasize that this is a proxy
 - Certain types of economic activity have a much greater nighttime radiance than others: e.g., a bustling daytime market will show very little activity whereas an all night gas station on a city's peripheral highway will show lots of activity (but that doesn't mean its an economic center)
 - Airports typically show lots of radiance. On one hand, an active airport *is* a place of a certain kind of economic activity, but it likely isn't the commercial district of a city
@@ -124,11 +124,11 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
 
-#### Methodology
+**Methodology**
 
 The map illustrates monthly temporal changes from 2014 to 2022 in the emission of nighttime lights, indicating changes in economic activity. Positive values represent an increase in the intensity of nighttime light emission and, by proxy, economic activity, while negative values represent a decrease in the intensity of nighttime light emission, and economic activity.
 
-### Bullet notes
+**Bullet notes**
 - Just the derivative of economic activity over time
 - All of the above about activity applies here as well
 
@@ -147,9 +147,9 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
 
-#### Methodology
+**Methodology**
 
-### Bullet notes
+**Bullet notes**
 - Can we got to 2019 now?
 - Talk about the various reasons for expansion?
 - Talk about possibiltiy of increased exposure?
@@ -165,7 +165,7 @@ _Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick
 
 ### Built-up Density
 
-#### Methodology
+**Methodology**
 
 This map shows the imperviousness percentage of the city’s surfaces, as measured by satellite imagery. Less pervious surfaces absorb less water. This measure is a useful proxy for the density of buildings in a built-up area: impervious surfaces are typically paved structures such as roads, parking lots, airports, etc., that are covered by water-resistant material like asphalt, concrete, or rooftops. 
 
@@ -183,11 +183,11 @@ Separate from population density, built-up density can indicate where more inter
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | ESA WorldCover | --- | --- | [European Space Agency](https://esa-worldcover.org/en) | 2020 | 2020, 2021 | Global | 10m |
 
-#### Methodology
+**Methodology**
 
 Land cover refers to the ground surface cover, including vegetation, urban infrastructure, water, and bare soil, among other classifications. Identifying land cover type helps to understand land utilization and inform planning policies and programs.
 
-### Bullet notes
+**Bullet notes**
 - Maybe acknowledge that the source of this is different from WSF so the built-up areas might slightly differ
 
 **Source data citation**
@@ -201,7 +201,7 @@ _Zanaga, Daniele, Ruben Van De Kerchove, Wanda De Keersmaecker, Niels Souverijns
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+**Methodology**
 
 This layer visualizes the geometric orientation of a city’s streets, specifically the proportion of streets that point east, west, north, south, or to any point around a compass. Street edge bearings can help illuminate the history of urban design, transportation planning, and morphology; evaluate existing transportation patterns and configurations; and explore new planning proposals and alternatives. 
 
@@ -220,7 +220,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+**Methodology**
 
 Intersection density is a measure of network compactness, conveying information about street connectivity. The amount and types of intersections in a road network help determine how a local community functions and the character of the streets themselves. In a good street network, most streets should connect at both ends. A high level of connectivity provides an efficient platform for dispersing traffic, facilitating route choice, and creating more comfortable conditions for people who travel by foot, bike, or transit.
 
@@ -235,7 +235,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+**Methodology**
 
 Using a proximity analysis along the existing road network, this map identifies the areas that are most- and least-accessible to schools. The analysis includes all facilities classified in OpenStreetMap as a school, kindergarten, college or university. Note that there may be more schools that are not included in OpenStreetMap.
 
@@ -250,7 +250,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+**Methodology**
 
 Using a proximity analysis along the existing road network, this map identifies the areas that are most- and least-accessible to schools. The analysis includes all facilities classified in OpenStreetMap as a health amenity, clinic, or hospital. Note that there may be more health facilities that are not included in OpenStreetMap.
 
@@ -267,14 +267,14 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Solar Atlas | --- | --- | [Solargis,World Bank](https://globalsolaratlas.info/map) | 2017 | NA | Global | 1km |
 
-#### Methodology
+**Methodology**
 
 Solar electricity offers a unique opportunity to achieve long-term energy sustainability goals. Photovoltaics (PV) is the most widely applied and versatile technology for solar power. The availability of solar energy depends on site conditions. This map displays an indicative estimate of daily specific yield, that is, how much energy a hypothetical PV system would produce for per unit of capacity (kWh/kWp). Values above 4.5  are considered excellent availability, while values between 3.5 and 4.5 are moderate.
 
 Map data obtained from the “Global Solar Atlas 2.0, a free, web-based application is developed and operated by the company Solargis s.r.o. on behalf of the World Bank Group, utilizing Solargis data, with funding provided by the Energy Sector Management Assistance Program (ESMAP). For additional information: https://globalsolaratlas.info
 The [Global Solar Atlas](https://globalsolaratlas.info) uses generalized theoretical settings for a quick assessment of PV power potential for a selected site. An optimum tilt angle of PV modules and 100% availability (no shutdowns due to failure) are assumed.
 
-### Bullet notes
+**Bullet notes**
 - Verify years
 - For interpretation: typically the differences within a city don't differ by very much. There are many reasons to factor into PV siting which are not included in this chart (such as?). The places with more availabiltiy in a city might have 4.5 kWh/kWp daily and the places with less have 4.3 kWh/kWp and it might make sense to site solar panels in the latter for other reasons
 - All of this is to say, typically you're not making location choices based on this map
@@ -295,7 +295,7 @@ _Data obtained from the “Global Solar Atlas 2.0, a free, web-based application
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global (GL) Annual PM2.5 Grids from MODIS, MISR and SeaWiFS Aerosol Optical Depth (AOD), v4.03 (1998 – 2019) | --- | --- | [NASA SEDAC,Columbia U CIESIN](https://sedac.ciesin.columbia.edu/data/set/sdei-global-annual-gwr-pm2-5-modis-misr-seawifs-aod-v4-gl-03) | 2022 | 1998-2019 | Global | 1km |
 
-#### Methodology
+**Methodology**
 
 The concentration of particulate matter (PM) is a key indicator of air quality since it is the most common air pollutant affecting short and long-term health. This map displays the average annual concentration (µg per m3) of ground-level fine particulate matter of 2.5 micrometers or smaller (PM2.5). 
 
@@ -303,7 +303,7 @@ PM2.5 particles are of greater concern than PM10 particles because their small s
 
 PM2.5 Grids are derived using annual data from 1998-2019 represent near-surface concentrations.
 
-### Bullet notes
+**Bullet notes**
 - Is this really 1998 to 2019?
 - Maybe acknowledge other size particulate matter
 - Name types of things that are and are not 2.5 µm or smaller (does this include exhaust, wildfire smoke, etc.)
@@ -325,13 +325,13 @@ _Center For International Earth Science Information Network-CIESIN-Columbia Univ
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | USGS Landsat 9 Level 2, Collection 2, Tier 1 | --- | --- | [USGS](https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature) | NA | 2021-Present | Global | 30m |
 
-#### Methodology
+**Methodology**
 
 Temperatures in an area are affected by many factors, such as land cover, elevation, slope, and proximity to water. Higher temperatures can generate or exacerbate negative effects related to health, social equity, and economic productivity. Typically, cities demonstrate higher temperatures than vegetated areas: construction materials, such as concrete, absorb more solar radiation; less vegetation results in less evapotranspiration; and more vehicle usage and mechanical cooling generate more heat.
 
 This map shows average surface temperatures from June through September, 2014–2023, at a 30-meter resolution. Note that it measures surface temperature rather than ambient temperature, which can differ by several degrees. Surface temperature is primarily useful for identifying hotter and cooler areas within a specific geography.
 
-### Bullet notes
+**Bullet notes**
 - Verify years, verify months
 - How this differs from air temp (it's in the write up above but maybe expand on)
 - We often use this to write about urban heat island effect, but apparently that needs to be measured at night (because the urban heat island effect is about nighttime heat retention). So, when is this measured? and acknowledge that it's only partially useful for discussing urban heat islands
@@ -347,7 +347,7 @@ _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 La
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Sentinel-2, Normalized Difference Vegetation Index (NDVI) | --- | --- | [European Space Agency](https://scihub.copernicus.eu/dhus/#/home) | 2020 | NA | Global | 10-20m |
 
-#### Methodology
+**Methodology**
 
 This map displays the Normalized Difference Vegetation Index, which ranges between -1 and 1, with higher numbers indicating a higher density of green vegetation. Values of less than 0.1 typically indicate water, rock, and otherwise barren land; values of 0.1 to 0.3 are associated with shrubs and grassland; 0.3 to 0.5 corresponds to moderate vegetation; and values of more than 0.5 correspond to dense vegetation such as forests or mature crops.
 Vegetation and green spaces in cities are associated with health benefits and the mitigation of environmental risks. More green space in a city can reduce temperatures and the urban heat island effect, lessen air pollution, and absorb floodwaters. Green spaces can also serve important civic, social, and quality of life functions.
@@ -369,13 +369,13 @@ NDVI-based measures do not account for the proximity and spatial arrangement of 
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Hansen et al., Global Forest Change | --- | --- | [U of Maryland](https://glad.earthengine.app/view/global-forest-change) | NA | 2000-2021 | Global | 1 arcsecond |
 
-#### Methodology
+**Methodology**
 
 Loss of forest areas and wetlands in urban catchments contributes to a reduction in green land cover. As soils are then more likely to be saturated with water, more precipitation runs off, increasing the risk of flash flooding. Halting the loss and degradation of natural systems and promoting their restoration can therefore be critical.
 
 1 arcsecond resolution. Trees are defined as vegetation taller than 5 meters.
 
-### Bullet notes
+**Bullet notes**
 
 - There's some method constraint about years of data differing for forest cover and deforestation. Investigate
 
@@ -392,7 +392,7 @@ _Hansen, M. C., P. V. Potapov, R. Moore, M. Hancher, S. A. Turubanova, A. Tyukav
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Global Active Archive of Large Flood Events | --- | --- | [Dartmouth Flood Observatory](http://floodobservatory.colorado.edu/Archives/index.html) | NA | 1985-Present | Global | NA |
 
-#### Methodology
+**Methodology**
 
 These events are recorded in the Dartmouth Flood Observatory’s Global Active Archive. The archive may not include all significant flood events. The death and displacement figures reflect the deaths and displacements for the entire flood extent, which may include areas greater than the city’s extent.
 
@@ -410,7 +410,7 @@ _Brakenridge, G.R. n.d. “Global Active Archive of Large Flood Events.” Dartm
 | Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
 | OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
 
-#### Methodology
+**Methodology**
 
 Fluvial, or riverine flooding, occurs when excessive rainfall over an extended period of time causes a river to exceed its capacity. The damage from a river flood can be widespread as the overflow affects smaller rivers downstream, often causing dams and dikes to break and swamp nearby areas.
 
@@ -435,7 +435,7 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 | Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
 | OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
 
-#### Methodology
+**Methodology**
 
 Pluvial, or surface water flooding, is caused when heavy rainfall creates a flood event independent of an overflowing water body. It can occur in any urban area — even higher elevation areas that lie above coastal and river floodplains.
 
