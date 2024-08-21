@@ -10,7 +10,7 @@
 | Global Cities Database | Population count | People | Oxford Economics | 2022 | 2000-2040 | Global | City-level |
 | City Population        | Population count | People | [Thomas Brinkhoff](http://www.citypopulation.de) | On-going | 1970-2024 | Global | Administration-level |
 
-#### Methodology
+*Methodology*
 
 Population figures are typically used as a denominator for many indicators, and are a measure of demand for services. The line chart above summarizes the city's population change according to census and other public data. High growth of urban populations, caused by rates of natural increase (more births than deaths) in urban areas, migration from rural to urban areas, and the transformation of rural settlements into urban places, puts pressure on cities to meet the new demand.
 
