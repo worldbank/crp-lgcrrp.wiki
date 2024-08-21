@@ -108,31 +108,6 @@ _Chi, Guanghua, Han Fang, Sourav Chatterjee, and Joshua E. Blumenstock. 2022. �
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
 
-**Methodology**
-
-This map measures the total emissions of nighttime lights from the monthly average of radiance for 2014 through 2022. Nighttime light radiance is a common proxy for economic activity: where there is more artificial light, there is generally more commercial activity. VIIRS observations are made fairly late at night, as its satellites cross the equator at around 1:30 local time; thus, the observed lights are typically street lights and nights which are left lit all night long. The correlation of nighttime light and economic activity is strongest for urban areas; it is less relevant in agricultural areas and areas with very low population density.
-
-**Bullet notes**
-- Emphasize that this is a proxy
-- Certain types of economic activity have a much greater nighttime radiance than others: e.g., a bustling daytime market will show very little activity whereas an all night gas station on a city's peripheral highway will show lots of activity (but that doesn't mean its an economic center)
-- Airports typically show lots of radiance. On one hand, an active airport *is* a place of a certain kind of economic activity, but it likely isn't the commercial district of a city
-- It's important then to remember that this is showing nighttime lights and not actual economic activity (BN: it might actually be good to just call this layert nighttime lights)
-- There are other interpretations of nighttime lights: why would a place be lit at night? It could be lit because it is a shopping district that people visit at night, but it could also be becaue there are lots of security lights (which I believe is actually why it's associated with economic activity). Security lights could mean a wealthier residential neighborhood or a train yard
-- I don't believe there is any additional calculation done to the nighttime lights to narrow them to economic activity
-- Maybe an exercise would be to talk through what nighttime lights could actually be showing
-- What time does VIIRS pass over Bangladesh? Is it 1:30ish globally?
-
-**Source data citation**
-_Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
-
---------
-
-### Economic Change
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
-
 **What is it?** 
 
 Economic activity is a measure of the monthly average radiance from nighttime lights. Nighttime lights are often a common proxy for economic activity because greater artificial light means more commercial activity.  
@@ -155,7 +130,35 @@ VIIRS observations are made crossing the equator at around 01:30 local time. The
 
 **How should we interpret it?** 
 
-Areas of higher nighttime light emission should be seen as indicators of high economic activity; however, it is a proxy of economic activity rather than a true measure of it. Other caveats include that certain types of economic activity may have higher rates of nighttime emission than others (e.g., A daytime market vs. A gas station). Other economic activities, such as airports or industrial centers, may have high rates of nighttime light emission but may not necessarily be the centers of economic activity. 
+Areas of higher nighttime light emission should be seen as indicators of high economic activity; however, it is a proxy of economic activity rather than a true measure of it. Other caveats include that certain types of economic activity may have higher rates of nighttime emission than others (e.g., A daytime market vs. A gas station). Other economic activities, such as airports or industrial centers, may have high rates of nighttime light emission but may not necessarily be the centers of economic activity.
+
+**Source data citation**
+_Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
+
+--------
+
+### Economic Change
+
+| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
+|---------|---------|---------|---------|---------|---------|---------|---------|
+| Visible Infrared Imaging Rediometer Suite (VIIRS) Stray Light Corrected Nighttime Day/Night Band Composites Version 1 | --- | --- | [NASA Earthdata](https://earthdata.nasa.gov/earth-observation-data/near-real-time/download-nrt-data/viirs-nrt) | NA | 2013-NRT | Global | 750m |
+
+**What is it?** 
+
+Economic change also leverages VIIRS nighttime lights data but analyzes the rate of change in nighttime radiance. Whereas economic activity looks at the monthly average of nighttime lights emission, economic change looks at the monthly temporal changes of average emission. Positive values represent an increase in nighttime lights emission and by proxy, economic activity, whereas negative values represent a decrease in nighttime lights emission and economic activity. 
+
+**Why use it?** 
+
+Similarly to economic activity, economic change data introduces a temporal dimension by analyzing shifts in nighttime lights over time to reveal patterns of economic transformation in an urban region. This approach allows for the identification of trends, such as growth, decline, or redistribution of economic activity, by observing how the intensity and distribution of nighttime lights evolve.  
+
+**How is this made?** 
+
+The data is processed and extracted in the same way as the economic activity data but is re-interpreted to look at temporal changes between months on nighttime lights emissions. 
+
+**How should we interpret it?** 
+
+Areas with positive values have experienced an increase in nighttime lights, which may denote an increase in economic activity, whereas negative values have experienced a decrease in nighttime lights, which may denote a decrease in economic activity. However, it is important to note that the same caveats as economic activity apply here as well, and that values closer to 0 (whether positive or negative) may not be significant indicators of economic change in a region. 
+
 **Source data citation**
 _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Band (DNB) Stray Light Characterization and Correction.” In Earth Observing Systems XVIII, 8866:549–66. SPIE. https://doi.org/10.1117/12.2023107._
 
