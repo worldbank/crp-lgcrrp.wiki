@@ -403,224 +403,64 @@ _Brakenridge, G.R. n.d. “Global Active Archive of Large Flood Events.” Dartm
 
 --------
 
-### Flooding Infrastructure Fluvial
+### Flooding
 
-| Dataset                             | Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-| ----------------------------------- | ----------- | ----- | ------ | ------------ | ------------- | -------- | ---------- |
-| Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
-| OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
+| Dataset  | Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
+| -------- | ----------- | ----- | ------ | ------------ | ------------- | -------- | ---------- |
+| Fathom-Global 3.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2022 | NA | Global | 1 arc second (30 m) |
 
-#### Methodology
+- Q:Why 15 cm
+- Q: Defended or undefended?
+- 30 m
 
-Fluvial, or riverine flooding, occurs when excessive rainfall over an extended period of time causes a river to exceed its capacity. The damage from a river flood can be widespread as the overflow affects smaller rivers downstream, often causing dams and dikes to break and swamp nearby areas.
+### What is this?
 
-The infrastructure assets shown here are provided by OpenStreetMap. There may be other roads, health facilities, schools, fire stations and police stations that are not cataloged by OpenStreetMap.
+There are 12 total maps for flooding. These consist of maps for the three main types of urban flooding (fluvial, pluvial and coastal), as well as their combination; each of these flood types is laid over layers for population density, built-up area expansion, and urban services (such as schools and health facilities) to show the areas and assets exposed to flooding.
 
-See Data Notes for more on the Fathom dataset.
+There are three main types of urban flooding:
+1. **Fluvial** or **riverine** flooding is floodwater from a watercourse, such as a river or canal. When the watercourse doesn't have capacity for the high levels of water flowing through it, the water overflows into surrounding areas. This overflow may occur because the water level is higher than the banks of the watercourse, or the high flow rate might break through an embankment. Often fluvial flooding is caused by instense rainfall or snowmelt upstream, though it can also be caused by other upstream factors, such as dam releases. Because fluvial flooding originates upstream, it can happen even when an area is not experiencing extreme precipitation, or even when it's dry.
 
-OpenStreetMap data may not include all facilities.
+2. **Pluvial** or **rainwater** flooding is floodwater that has not yet, or cannot, reach a watercourse. It is independent of an overflowing water body and it can occur in any urban area — even higher elevation areas that lie above and far from coastal and river floodplains. Pluvial flooding consists of both surface water and flash flooding, which both typically come from extreme rainfall.[^Zurich] **Surface water flooding** happens when the rainwater overwhelms an area's drainage system, (whether natural or constructed) so that it cannot absorb and move the floodwater. This flooding can occur slowly, as it may take time for the drainage system to fill. Though slow, it can be very destructive, especially as the water may sit for a long time. **Flash floods**, as the name indicates, are much faster. The water comes so quickly that it may flood an area even while the drainage system still has capacity – the water just hasn't had time to reach it. These floods are often due to torrential rains in the nearby area and are aggravated by water funneling in from local places with higher elevation. Pluvial flooding of both types is worsened by more impermeable surfaces, such as concrete, which can limit water infiltration and increase the speed and amount of water running off the ground.
 
-**Source data citation**
+[^Zurich]: https://www.zurich.com/knowledge/topics/flood-and-water-damage/three-common-types-of-flood 
 
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
+3. **Coastal** flooding occurs when sea water inundates or covers normally dry coastal land. Often coastal flooding happens when severe winds correspond with high tides, blowing the tidal waters landward in a storm surge. Coastal flooding can also occur, though, when tides are lower with greater winds, with tsunamis and no wind, and simply due to rising sea levels which push tides above historic levels. Due to the effects of climate change (e.g. sea level rise and an increase in extreme weather events), damage due to coastal flooding has intensified.
 
-_“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
+These maps also include the **combined** flood zones for these three flood types. The area of combined flooding is relevant not only for understanding the total extent of places exposed to any kind of flooding, but also because the three flood types are not always distinct: instead, they can compound, such as when a coastal storm surge raises the sea level, reducing the drainage system's capacity to absorb surface water. Similarly, a regional precipitation event very well might cause rivers to overflow and also flood the area with surface water. The concurrence of pluvial, fluvial and coastal flooding often aggravates the damage potential they individually produce.
 
---------
+For more information on the [population](#population-density), [built-up area](#built-up-area), and TK infrastructure underlays, see their individual sections.
 
-### Flooding Infrastructure Pluvial
+### Why use it?
 
-| Dataset                             | Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-| ----------------------------------- | ----------- | ----- | ------ | ------------ | ------------- | -------- | ---------- |
-| Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
-| OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
+All three types of flooding are very pertinent to cities. First, the mere density of urban areas means that more people and more assets are exposed should a hazard occur. Second, cities frequently sit in more flood prone areas. Human settlements are very often situated near rivers for, among other things, increased water access, land fertility and mobility. While very helpful for many reasons, this location near water also increases exposure to fluvial flooding. Similarly, settlements near the sea face exposure to coastal flooding. Some common forms of built-up development have also made, and make, urban areas more flood prone. The pavement of urban areas and the use of impermeable materials, such as TK traditional asphalt and concrete, seal the ground and prevent rainwater from draining. In addition, urban areas often reroute or alter natural water ways and drainage routes.
 
-#### Methodology
+Flooding can have devastating effect on a place and its people, through injury, destruction and disruption. It can cause
 
-Pluvial, or surface water flooding, is caused when heavy rainfall creates a flood event independent of an overflowing water body. It can occur in any urban area — even higher elevation areas that lie above coastal and river floodplains.
+- immediate harm to people, as the floodwater's depth and velocity can cause death and injury;
+- damage to buildings and other assets, such as homes, schools, bridges, markets, agricultural crops, businesses, industrial facilities and cultural sites;
+- disruption of social and economic life, as it restricts movement and access and causes power outages;
+- environmental damage, as the flooding causes and carries leaks of pollutants; and
+- displacement, as people leave their homes to avoid all of these harms.
 
-The infrastructure assets shown here are provided by OpenStreetMap. There may be other roads, health facilities, schools, fire stations and police stations that are not cataloged by OpenStreetMap.
+By knowing where flooding is most likely to occur (as well as its likely particular causes and its origins), cities are more able to decrease both exposure and vulnerability. This knowledge can guide urban development and the siting of new projects away from exposed areas, and inform where flood mitigation projects should be focused.
 
-See Data Notes for more on the Fathom dataset.
+A variety of responses are possible, including both structural and non-structural interventions. Structural interventions include "blue" infrastructure, like retention poinds, bioswales, water squares, underground storage and floodplain extension; "green" infrastructure, like mangroves, salt marshes and green roofs; and "grey" infrastructure, like dikes, canals, pump stations, storm surge barriers, flood walls and sea walls. Non-structural interventions include warning systems, emergency institutions, and changes to building codes. A spatial understanding of a city's flood exposure can direct a city's efforts on where to build flood infrastructure, where not to build non-flood projects, and how to spatially adapt non-structural interventions.
 
-OpenStreetMap data may not include all facilities.
+The overlay with **population density** indicates which areas of expected flooding would likely affect the most people. It also indicates the kinds of preparedness and coordination different areas may require during a flood disaster. Areas with greater population density may likely require greater resource allocation and longer evacuation times.
 
-**Source data citation**
+Within a city's boundaries, not at land is developed. The overlay with **built-up area** shows how the flood zone intersects with where buildings are. This juxtaposition is helpful for multiple reasons. First, it indicates different types of exposure. Flooding in built-up areas and non-built-up areas can both be problematic, but the kind of impact will differ as the former would damage buildings while the second may destroy crops (TK more). Second, as stated previously, urban areas often comprise impervious surfaces, a map of built-up area shows how pluvial flooding may be increased in developed zones. Third, the map of built-up area shows the physical expansion of the city in recent decades. It may indicate how urban factors such as land price [TK rents], zoning, TK etc are guiding the city toward or away from flood zones. Knowing whether newer or older construction is more common in flood zones can also indicate the likely types of construction in the flood zones, and how flood resilient they likely are.
 
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
+The **social infrastructure** underlay maps where hospitals, schools, fire stations and police stations are located, and is especially helpful for understanding a city's disaster response. These services are obviously important to a city's functioning and so it is important to know their exposure. Even moreso, however, each of these services and facilities are central in the immediate aftermath of a disaster. Flooding can cause serious injury, and so access to hospitals and health clinics is imperative. If these facilities are themselves exposed to flooding, they are less able to meet the needs of flooding's victims elsewhere in the city. Similarly, fire and police services are often first responders in the wake of a crisis: if they are exposed to flooding, they are less able to respond. Finally, while the educational aspect of schools may be less pertinent during and immediately after a flood event, schools are often larger public buildings which can house displaced peoples. (TK investigate)
 
-_“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
+### How is this made?
 
---------
+The global flood map begins with a high resolution global map of elevation: water flows downhill and fills basins, so it's important to know where the downhills and basins are. This elevation map uses the Copernicus Digital Elevation Model, but then removes surface objects like buildings and forests. This terrain model, though, does not include river depths – it shows rivers' water surfaces not the river beds. Water channel depth, then, needs to be derived by by estimating water flow through the channel and calculating the necessary depth of each cross section for that flow. Onto this adapted terrain model, the flood model then layers on hydrodynamic models simulating how water moves across terrain during extreme riverflow and rainfall events, and hydrological models simulating how water moves across water systems. Finally, the frequency and magnitude of extreme precipitation events (as well as how they are expected to change with climate change) are factored in. The resulting model has a critical success index (ratio of total observed events and predicted events that were both true events and predicted) of 0.75.
 
-### Flooding Infrastructure Pluvial
+To read more about Fathom's methodology, read about their "method stack" [here](https://www.fathom.global/product-stack/). Each step in the process includes research articles which go further in depth.
 
-Coastal flooding occurs when water inundates or covers normally dry coastal land as a result of high or rising tides or storm surges. Due to the effects of climate change (e.g. sea level rise and an increase in extreme weather events), damage due to coastal flooding has intensified.
-The infrastructure assets shown here are provided by OpenStreetMap. There may be other roads, health facilities, schools, fire stations and police stations that are not cataloged by OpenStreetMap.
+### How should I interpret it?
 
-Map data from OpenStreetMap and Fathom, “Flood Hazard: Global 2.0”. See Data Notes for more on the Fathom dataset.
-
-OpenStreetMap data may not include all facilities.
-
---------
-
-### Flooding Infrastructure Combined
-
-| Dataset                             | Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-| ----------------------------------- | ----------- | ----- | ------ | ------------ | ------------- | -------- | ---------- |
-| Fathom-Global 2.0 Flood Hazard Data | ---         | ---   | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019         | NA            | Global   | 90m        |
-| OpenStreetMap                       | ---         | ---   | [OpenStreetMap](https://www.openstreetmap.org/) | NA    | NA            | Global   | NA         |
-
-#### Methodology
-
-​Many urban areas experience both fluvial and pluvial floods; places near rivers are preferred settlement areas, and a predominantly sealed urban surface prevents water infiltration, facilitating surface inundation. This problem is exacerbated in cities with insufficient or non-existent sewer systems.
-
-The infrastructure assets shown here are provided by OpenStreetMap. There may be other roads, health facilities, schools, fire stations and police stations that are not cataloged by OpenStreetMap.
-
-See Data Notes for more on the Fathom dataset.
-
-OpenStreetMap data may not include all facilities.
-
-**Source data citation**
-
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
-
---------
-
-### Flooding Built-up Fluvial
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
-| World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
-
-#### Methodology
-
-​The placement of assets in low-lying urban areas close to rivers has significantly intensified cities’ sensitivity to river floods.
-
-footnote: Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom 
-
-**Source data citation**
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
-
---------
-
-### Flooding Built-up Pluvial
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
-| World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
-
-#### Methodology
-
-Tarmacked and paved surfaces, which limit water infiltration and increase the speed and amount of water running off the ground, lead to rainwater flooding in urban areas. This phenomenon is exacerbated by the alteration of natural drainage routes, resulting in reduced urban capacity for excess water.
-
-footnote: Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom dataset.
-
-**Source data citation**
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
-
---------
-
-### Flooding Built-up Coastal
-
-Coastal flooding is becoming more common in cities due to climate change and other human-related environmental impacts, such as land subsidence and sea level rise.
-
-Map data from DLR, 2015, and Fathom. See Data Notes for more on the Fathom dataset.
-
---------
-
-### Flooding Built-up Combined
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 2019 | NA | Global | 90m |
-| World Settlement Footprint Evolution | --- | --- | [German Aerospace Center](https://download.geoservice.dlr.de/WSF_EVO/files/) | 2021 | 1985-2015 | Global | 30m |
-
-#### Methodology
-
-Intense rainfall in urban areas can generate both pluvial flooding due to the limited capacity of drainage systems, as well as fluvial flooding caused by deluges from river channels. The concurrence of pluvial, fluvial and coastal flooding often aggravates the damage potential they individually produce.
-
-**Source data citation**
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Marconcini, Mattia, Annekatrin Metz- Marconcini, Thomas Esch, and Noel Gorelick. 2021. “Understanding Current Trends in Global Urbanisation - The World Settlement Footprint Suite.” GI_Forum 2021, Volume 9, (June): 33–38. https://doi.org/10.1553/giscience2021_01_s33._
-
---------
-
-### Flooding Population Fluvial
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
-| WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
-
-#### Methodology
-
-Human settlements along streams and river basins are highly vulnerable to the flow of water. People are particularly sensitive to flooding in cases where population density is high, zoning regulations are absent or not enforced, flood controls are weak, and emergency response infrastructure and early warning systems are lacking.
-
-See Data Notes for more on the Fathom dataset.
-
-**Source data citation**
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
-
---------
-
-### Flooding Population Pluvial
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
-| WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
-
-#### Methodology
-
-One consequence of increased population density in cities is an increase in impermeable surfaces, which leads to an increase in storm-water runoff.
-
-See Data Notes for more on the Fathom dataset.
-
-**Source data citation**
-
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
-
---------
-
-### Flooding Population Coastal
-
-Coastal flooding significantly impacts coastal communities by causing displacement, property damage, and economic loss, disrupting daily life and local economies. Additionally, it exacerbates health risks, undermines infrastructure, and leads to biodiversity loss and ecosystem damage, further intensifying long-term social and environmental challenges.
-
-Map data from WorldPop and Fathom. See Data Notes for more on the Fathom dataset.
-
---------
-
-### Flooding Population Combined
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Fathom-Global 2.0 Flood Hazard Data | --- | --- | [Fathom](https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/) | 
-| WorldPop | --- | --- | [WorldPop](https://www.worldpop.org/) | NA | 2000-2020 | Global | 100m |
-
-#### Methodology
-
-When populations are exposed, vulnerable, dense, and ill-prepared, the effects of climate change on them are exacerbated along with the increased intensity and frequency of harmful flood events.
-
-See Data Notes for more on the Fathom dataset.
-
-**Source data citation**
-_“Fathom-Global 2.0 Flood Hazard Data.” n.d. Fathom. https://www.fathom.global/product/flood-hazard-data-maps/fathom-global/._
-
-_Bondarenko, Maksym, David Kerr, Alessandro Sorichetta, and Andrew Tatem. 2020. “Census/Projection-Disaggregated Gridded Population Datasets for 189 Countries in 2020 Using Built-Settlement Growth Model (BSGM) Outputs.” University of Southampton. https://doi.org/10.5258/SOTON/WP00684._
+These maps show the 15-cm flood zones with 1-in-10, 1-in-100 and 1-in-1000 year return periods. That is, they show the areas that are expected to flood to a depth of at least 15 centimeters at least once in a 10-year, 100-year or 1,000 year span. It is important to note, though, that due to the effects of climate change, with its change in precipitation levels and increase in extreme events, the expected frequency of flooding is changing. In general, flooding is expected to become more frequent and more severe. 
 
 --------
 
@@ -724,18 +564,38 @@ Note that the cited damage level is for the earthquake overall, not necessarily 
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Global liquefaction susceptibility map | --- | --- | [NA](https://zenodo.org/record/2583746) | 2019 | NA | Global | 1km |
+| Global liquefaction susceptibility map | --- | --- | [NA](https://zenodo.org/record/2583746) | 2019 | NA | Global | 1.2 km |
 
-#### Methodology
 
-While all of the city has the same likelihood of seismic activity, areas within a city will typically have differing levels of vulnerability, due to factors such as soil and building construction. Liquefaction is a phenomenon where loosely packed or waterlogged sediments, particularly beneath buildings and under structures, lose their strength in response to strong ground shaking. Liquefaction in the event of an earthquake can cause increased damages.
+### What is this?
 
-This map calculates the likelihood of liquefaction using a combination of indicators such as peak ground velocity, precipitation and others. Each level determines a threshold of confidence regarding the probability of liquefaction in the particular pixel area.
+One of the ways earthquakes can cause damage is through temporarily converting the ground into a liquid-like phase, in a process called **soil liquefaction**. Strong vibrations or increased water pressure in water-satured sediment allow the formerly stable and static soil particles to move around and behave like a fluid. Essentially, the added energy is sufficient to convert the solid ground into a pseudo-liquid. When the ground begins acting like a liquid, it loses strength and can no longer support weight, such as buildings or bridges. Without solid foundations, the structures can collapse. The liquified earth is also able to flow down even gentle slopes, causing landslides. This map shows which parts of the city are most susceptible to soil liquefaction, and therefore which areas are more vulnerable to liquefaction-based damage should an earthquake occur.
 
-footnote: Map data from Zorn & Koks, 2019.
+Liquefaction is typically discussed in relation to earthquakes, but non-seismic loads can also increase pore water pressure to the point of triggering liquefaction. Examples of non-seismic triggers include the failures of dams and mine tailings impoundments. [^Kramer]
 
-### Bullet notes
-- Note that liquefaction susceptibility can be high while the likelihood of seismic activity is low. Liquefaction susceptibility is the susceptibility in the case of a =n earthquake.
+[^Kramer]: Kramer, Steven Lawrence. 1985. ["Liquefaction of Sands Due to Non-seismic Loading (Landslide, Triaxial, Compiance, Montana)"](https://www.proquest.com/openview/bd9efecaff7df535c0654c9f582ed1ff/1)
+
+### Why use it?
+
+While all of a city has the same likelihood of seismic activity (given the geographic scale of earthquakes), not all areas will have the same susceptibility to liquefaction, and therefore different risks of liquefaction-based damage in the event of an earthquake. Factors such as softer soil, greater slope, and worse drainage can heighten the risk of liquefaction and the damage it can cause. Understanding which areas are more susceptible can inform response measures.
+
+The three general ways to reduce an area's liquefaction risk are to avoid susceptible areas, strengthen structures, and strengthen the soil. The most basic response is to decrease exposure by avoiding construction and inhabitance in liquefaction-prone areas: keep people and assets to areas that will handle earthquake activity better. It is not always possible to avoid susceptible areas, especially when they are already inhabited. In this case, it is important to engineer structures, and specifically their foundations, to be more liquefaction resistant. The most fundamental response to liquefaction susceptibility is mitigation by way of strengthening the soil. Soil conditions can be imporved by various methods, including drainage, soil densification and sediment replacement.[^UW]
+
+[^UW]: Johansson, Jörgen. 2000. [Soil Liquefaction](https://depts.washington.edu/liquefy/html/how/how1.html). University of Washington.
+
+### How is this made?
+
+This liquefaction susceptibility map is generated by a geospatial regression model for designed for global application by [Zhu et al.](https://doi.org/10.1785/0120160198). (The team actually developed two models: a coastal model and inland model. The liquefaction susceptiblity map combines these two models, using the coastal model for regions within 20 kilometers of the sea, and the inland model for everywhere else.) The probability model was trained on the observed liquefaction of 27 earthquake events in 6 countries, including events where no liquefaction was observed, and uses proxies for soil density, soil saturation and earthquake loading as explanatory variables. As a proxy for earthquake loading the model uses peak ground velocity (PGV, the maximum ground velocity recorded during a particular seismic event), and as a proxy for soil density, the a slope-derived time-averaged shear wave velocity $V_{S30}$. $V_{S30}$ is the speed at which a shear wave (a seismic wave travelling perpendicular to the direction of propagation, and also known as a secondary or S-wave) travels from the surface to a depth of 30 meters. This variable, which is often used to quantify soil conditions, requires on the ground measurement. The model, therefore, approximates the variable using slope. For soil saturation, the model uses a number of variables: the coastal model uses precipitation, distance to water bodies, and, for the inland model, the water table depth.
+
+As trained, the model is a liquefaction probability model. It predicts how likely liquefaction is in an area *given the empirical characteristics of an observed earthquake*. While this prediction is useful for validating the model's performance, it is not useful for understanding which areas are susceptible to future liquefaction. To convert the probability model into a susceptibility model, the PGV variable (which describes the seismic activity of a particular earthquake) is simply removed from the trained model. The resulting values not individually meaningful in an absolute sense, but they can be classed to show which areas have less and greater susceptibility. In this map, the values are classed as very low, low, moderate, high and very high.
+
+### How should I interpret it?
+
+This map shows areas' *susceptibility* to liquefaction rather than their *probability* of liquefaction. Whereas probability quantifies how likely an event is to occur in a certain time period (e.g., *in the next 10 years* or *during this window*), susceptibility measures how likely an event is to occur given a triggering event. One way this difference is often described is that probability includes a temporal dimension while susceptibility does not and is limited to the inherent characteristics of a place. This difference can be seen in the construction of the liquefaction susceptibility model: the model was first developed with the PGV of historical earthquakes – that is, they included a trigger event; to make it a susceptibility model that applied beyond those specific events, the PGV was removed, leaving more or less unchanging characteristics, soil density and soil saturation.
+
+Because the likelihood of a triggering earthquake is excluded, it is important to understand that liquefaction susceptiblity may be high in areas where the probability of seismic activity is low. Similarly, areas with low liquefaction susceptibility may have high probabilities of earthquakes and could experience significant seismic damage in other ways. It is helpful, then, to view liquefaction susceptibility maps in conjunction with maps of seismic hazard.
+
+It is also important, when using these specific liquefaction maps, to remember that they were developed using globally available data. The tradeoff of this choice, which made susceptibility maps available to far more areas, is that the maps take into account less site-specific data than an on the ground assessment would. For example, the time-averaged shear wave velocity $V_{S30}$, which is used to quanitify soil density, is calculated using slope rather than *in situ* testing. This means that areas sharing similar slope characteristics but having different compositions (sand, rock, etc.) have the same alleged soil density in this model. While the model performs quite well, on the ground analysis could give a more localized picture of susceptiblity. Similarly, the resolution of the model is quite low, at a 1.2-kilometer grid size. Liquefaction susceptibility may vary significantly within these grid cells, depending on the composition of the soil.
 
 **Source data citation**
 _Zorn, Conrad, and Elco Koks. 2019. “Global Liquefaction Susceptibility Map.” Zenodo. https://doi.org/10.5281/ZENODO.2583746._
@@ -786,15 +646,38 @@ _V Silva, D Amo-Oduro, A Calderon, J Dabbeek, V Despotaki, L Martins, A Rao, M S
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-#### Methodology
+### What is this?
+
+Some roads are more important than others to an area's road network. They connect more parts of the city, are used by more people on more trips, and cause larger problems when obstructed. This map shows an approximation of how important, or critical, each road segment (the length between two intersections) is to the overall network. Higher percentages indicate higher importance.
+
+### Why use it?
+
+Roads are crucial for the movement of people and goods throughout, and in and out of, a city. Knowing which parts of a road network are most critical is helpful for understanding where a city's mobility is most vulnerable, as well as where non-disaster interventions could be targeted.
+
+The criticality map highlights segments within a road network that, if blocked due to flooding or other hazards, would cause a high degree of disruption to travel across the city. The obstruction of a non-critical street may only annoy people who live nearby, while the obstruction of a more critical highway could broadly disrupt economic and social life in the city, slow emergency services during a crisis, and even prevent evacuation. 
+
+By knowing which segments are most critical, a city can work towards making the road network more resilient. This effort may involve elevating particular segments to lift them above the flood zone, repaving them with more permeable materials, reconstructing the soil sediment underneath, or adding green infrastructure such as bioswales alongside or erosion-preventing vegetation. The resilience effort could also redesign the road network more broadly, by adding network alternative routes and guiding traffic through less hazard-exposed areas.
+
+The criticality map can also inform interventions less related to disaster preparedness but still very important. For example, a critical road may be a strong candidate for a bus rapid transit route or other public transit. Alternatively, it may be wise to put transit routes near but not along these most critical segments in order to not trap them in congestion. Locations along critical roads may also be good sites for public facilities, as these locations are closer to more parts of the city along the road network. (It is important to note, however, that by placing these facilities along critical segments, the city would be making the segments even more critical.) Finally, roads can also be obstructed by non-disaster events, such as major construction. An awareness of the most critical segments could inform the city of the possible transport and congestion impact a major construction project could have.
 
 This layer visualizes an approximation of road network criticality. It highlights segments within a road network that, if blocked due to flooding or other hazards, would cause a high degree of disruption to travel across the city. Segments in red are the most critical for the overall connectivity of the city.
 
-Note that cities vary substantially in their probability of disruption due to failure of a small number of road segments; for example, when a street network follows a grid pattern or has many alternative routes between destinations, the risk of disruption owing to the failure of key road segments is lower. In contrast, other cities have particular road segments whose failure would affect a large proportion of journeys across the city.
+### How is this made?
 
-Map data from OpenStreetMap.
+Criticality here is measured by calculating *betweenness* for each segment. Betweenness for a segment is calculated by first mapping the shortest path from each intersection to every other intersection. Once all intersections have been connected to all other intersections, the total number of trips is counted, as well as the number of trips that use each road segment in the network.[^criticality_caveat] Each segment's betweenness score is the percentage of total trips that use that segment.
 
-Criticality is measured by calculating *betweenness* for each segment. Betweenness for a segment is calculated by mapping the shortest path from each intersection to every other intersection, and then taking the percentage of all trips that use that segment.
+The road networks used in this analysis come from OpenStreetMaps. The analysis only includes primary and secondary roadtypes.
+
+[^criticality_caveat]: Depending on the city size, the model may only use a sample of intersections, rather than all the intersections in the city. The resulting betweenness scores are shown to be similar.
+
+### How should I interpret it?
+
+Question: does GOST acknowledge highways or road type? What secondary roads are included?
+
+Cities vary substantially in their distributions of criticality, and therefore in their probabilities of network disruption due to the failure of a small number of road segments. For example, when a street network follows a grid pattern or has many alternative routes between destinations, the risk of disruption owing to the failure of key road segments is lower. In contrast, other cities have particular road segments whose failure would affect a large proportion of journeys across the city.
+
+The user of this road criticality assessment should bear in mind a number of caveats. For computational reasons, this analysis treats all primary and secondary roads equivalently (TK verify), as well as all intersections equivalently. This simplification does not necessarily reflect reality. Some intersections are near the homes and workplaces of hundreds of people, while others are near the homes and workplaces of very few. Many more people will be initiating trips from the former than from the latter. Similarly, road segments differ in quality, with some being designed for greater traffic and greater speeds (e.g., a highway coursing through a city, or arterial roads running parallel to other streets in a grid). In addition, not everyone takes the shortest route: for many reasons, including congestion, road quality, familiarity, beauty, and comfort, people may take less direct routes. These more indirect routes will in some instances diffuse the network's criticality, while in other instances concentrate it.
+
 
 **Source data citation**
 _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
