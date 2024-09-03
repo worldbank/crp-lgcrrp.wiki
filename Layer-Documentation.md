@@ -168,7 +168,7 @@ _Mills, Stephen, Stephanie Weiss, and Calvin Liang. 2013. “VIIRS Day/Night Ban
 
 --------
 
-### WSF
+### Built-up Area
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
@@ -481,7 +481,7 @@ _Brakenridge, G.R. n.d. “Global Active Archive of Large Flood Events.” Dartm
 - Q: Defended or undefended?
 - 30 m
 
-### What is this?
+**What is this?**
 
 There are 12 total maps for flooding. These consist of maps for the three main types of urban flooding (fluvial, pluvial and coastal), as well as their combination; each of these flood types is laid over layers for population density, built-up area expansion, and urban services (such as schools and health facilities) to show the areas and assets exposed to flooding.
 
@@ -498,7 +498,7 @@ These maps also include the **combined** flood zones for these three flood types
 
 For more information on the [population](#population-density), [built-up area](#built-up-area), and TK infrastructure underlays, see their individual sections.
 
-### Why use it?
+**Why use it?**
 
 All three types of flooding are very pertinent to cities. First, the mere density of urban areas means that more people and more assets are exposed should a hazard occur. Second, cities frequently sit in more flood prone areas. Human settlements are very often situated near rivers for, among other things, increased water access, land fertility and mobility. While very helpful for many reasons, this location near water also increases exposure to fluvial flooding. Similarly, settlements near the sea face exposure to coastal flooding. Some common forms of built-up development have also made, and make, urban areas more flood prone. The pavement of urban areas and the use of impermeable materials, such as TK traditional asphalt and concrete, seal the ground and prevent rainwater from draining. In addition, urban areas often reroute or alter natural water ways and drainage routes.
 
@@ -664,7 +664,7 @@ Note that the cited damage level is for the earthquake overall, not necessarily 
 | Global liquefaction susceptibility map | --- | --- | [NA](https://zenodo.org/record/2583746) | 2019 | NA | Global | 1.2 km |
 
 
-### What is this?
+**What is this?**
 
 One of the ways earthquakes can cause damage is through temporarily converting the ground into a liquid-like phase, in a process called **soil liquefaction**. Strong vibrations or increased water pressure in water-satured sediment allow the formerly stable and static soil particles to move around and behave like a fluid. Essentially, the added energy is sufficient to convert the solid ground into a pseudo-liquid. When the ground begins acting like a liquid, it loses strength and can no longer support weight, such as buildings or bridges. Without solid foundations, the structures can collapse. The liquified earth is also able to flow down even gentle slopes, causing landslides. This map shows which parts of the city are most susceptible to soil liquefaction, and therefore which areas are more vulnerable to liquefaction-based damage should an earthquake occur.
 
@@ -672,7 +672,7 @@ Liquefaction is typically discussed in relation to earthquakes, but non-seismic 
 
 [^Kramer]: Kramer, Steven Lawrence. 1985. ["Liquefaction of Sands Due to Non-seismic Loading (Landslide, Triaxial, Compiance, Montana)"](https://www.proquest.com/openview/bd9efecaff7df535c0654c9f582ed1ff/1)
 
-### Why use it?
+**Why use it?**
 
 While all of a city has the same likelihood of seismic activity (given the geographic scale of earthquakes), not all areas will have the same susceptibility to liquefaction, and therefore different risks of liquefaction-based damage in the event of an earthquake. Factors such as softer soil, greater slope, and worse drainage can heighten the risk of liquefaction and the damage it can cause. Understanding which areas are more susceptible can inform response measures.
 
@@ -743,11 +743,11 @@ _V Silva, D Amo-Oduro, A Calderon, J Dabbeek, V Despotaki, L Martins, A Rao, M S
 |---------|---------|---------|---------|---------|---------|---------|---------|
 | OpenStreetMap | --- | --- | [OpenStreetMap](https://www.openstreetmap.org/) | NA | NA | Global | NA |
 
-### What is this?
+**What is this?**
 
 Some roads are more important than others to an area's road network. They connect more parts of the city, are used by more people on more trips, and cause larger problems when obstructed. This map shows an approximation of how important, or critical, each road segment (the length between two intersections) is to the overall network. Higher percentages indicate higher importance.
 
-### Why use it?
+**Why use it?**
 
 Roads are crucial for the movement of people and goods throughout, and in and out of, a city. Knowing which parts of a road network are most critical is helpful for understanding where a city's mobility is most vulnerable, as well as where non-disaster interventions could be targeted.
 
