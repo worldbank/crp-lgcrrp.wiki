@@ -413,14 +413,38 @@ _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 La
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Sentinel-2, Normalized Difference Vegetation Index (NDVI) | --- | --- | [European Space Agency](https://scihub.copernicus.eu/dhus/#/home) | 2020 | NA | Global | 10-20m |
+| Sentinel-2, Normalized Difference Vegetation Index (NDVI) | --- | --- | [European Space Agency](https://scihub.copernicus.eu/dhus/#/home) | 2020 | NA | Global | 10m |
 
-**Methodology**
+**What is this?**
 
-This map displays the Normalized Difference Vegetation Index, which ranges between -1 and 1, with higher numbers indicating a higher density of green vegetation. Values of less than 0.1 typically indicate water, rock, and otherwise barren land; values of 0.1 to 0.3 are associated with shrubs and grassland; 0.3 to 0.5 corresponds to moderate vegetation; and values of more than 0.5 correspond to dense vegetation such as forests or mature crops.
-Vegetation and green spaces in cities are associated with health benefits and the mitigation of environmental risks. More green space in a city can reduce temperatures and the urban heat island effect, lessen air pollution, and absorb floodwaters. Green spaces can also serve important civic, social, and quality of life functions.
+This map shows the density and health of vegetation, as observed by satellite sensors. Specifically, it shows the normalized difference vegetation index, or NDVI, which uses visible and non-visible light to quantify vegetation on a scale of -1 to 1. Values below 0.1 indicate water, rock, or artifical surfaces, and higher values indicate greater vegetation.
 
-NDVI-based measures do not account for the proximity and spatial arrangement of green spaces within areal units. They also do not address the vertical dimension and density of green urban buildup.
+**Why use it?**
+
+Knowing the distribution and density of plant life in and around a city is helpful for a variety of reasons. NDVI data can inform urban planning, environmental management, and public health initiatives. More plant matter in cities is associated with health benefits and the mitigation of environmental risks. Vegetation in a city can reduce temperatures and the urban heat island effect, and is an important component of passive cooling. It can also lessen air pollution by means of the deposition, dispersion and modification of pollutant particulate matter[^vegetation-pollution]. Plants absorb rainwater and slow the flow of surface water to reduce flooding (though, [flooding can also increase](https://www.researchgate.net/publication/281463152_Effect_of_vegetation_on_floods_The_case_of_the_River_Magra) in areas where flow has slowed), and hold hillsides together to reduce erosion in the event of flooding. Increased vegetation may even alter an area's climate, which in turn affects the frequency and magnitude of flooding.[^vegetation-altering-climate]. Green spaces in a city can also serve important civic, social, and quality of life functions, by offering spaces for gathering and activity. This role can be especially crucial during health events, such as the COVID-19 pandemic, when the increased air flow of outdoor spaces made it often healthier to spend time outside rather than inside.
+
+This map shows the [TK average] distribution of vegetation around a city, but NDVI is also useful when different time periods are compared. With multiple data points across time, NDVI can show such things as the increase and decrease of biomass, the health of plants, and the presence of drought. (The City Scan also uses NDMI, the normalized difference moisture index, for measuring drought.)
+
+[^vegetation-pollution]: https://www.sciencedirect.com/science/article/pii/S0048969721036779
+[^vegetation-altering-climate]: https://sustainability.stanford.edu/news/how-vegetation-alters-climate https://ui.adsabs.harvard.edu/abs/2013EGUGA..1513983P
+
+**How is this made?**
+
+NDVI is calculated using remote sensing data, either from satellite or aerial vehicles. In this particular project, the remote sensing data is collected by the Copernicus Programme's (/European Space Agency's) Sentinel-2 mission's two satellites, which capture multiple ranges of light reflected from the earth's surface.[^bands] By combining these ranges in different ways, different phenomena on earth can be observed. Vegetation is highlighted by combining the near-infrared radiation and red radiation bands: NDVI takes the difference of near-infrared radiation ($NIR$) and red radiation ($Red$) and divides it by the two bands' sum.
+
+$$NDVI = \frac{NIR - Red}{NIR + Red}$$
+
+It may seem odd that this measurement uses the red, rather than green, radiation band. Plants appear green to the human eye because, within the visible spectrum, they strongly absorb red and blue light, and reflect green light. However, plants are typically much more reflective of near infrared light, and the comparison of near infrared radiation to red radiation is more indicative of vegetation than the comparison of green radiation to red radiation.
+
+The user generating the map has the option to plot year-round NDVI or the NDVI of the hottest months. [TK please review] The choice may depend on the specific geography: a user may choose to plot the seasonal NDVI values to diminish the effect of colder months when plants are dormant and emiting lower NDVI values, or when snowcover will yield negative NDVI values. Alternatively, a user may plot year-round values in a place with hot and dry summers, where vegetation is similarly dormant due to dryness. Both the year-round and seasonal values take the average monthly value from 2014 to 2023, with the seasonal values using the three on-average hottest months, as identified in the [land surface temperature calculation](#summer-lst).) 
+
+[^bands]: Sentinel-2 satellites capture 13 bands. NDVI uses bands number 4 and 8 for red (650–860 nm wavelength) and near-infrared (780–885 nm) radiation, respectively. While the satellites observe the the earth's surface at a resolution of 10–60 meters, both bands 4 and 8 have a resolution of 10 meters. See https://custom-scripts.sentinel-hub.com/custom-scripts/sentinel-2/ndvi/.
+
+**How should I interpret it?**
+
+NDVI ranges between -1 and 1, with higher numbers indicating a higher density of healthy vegetation. Values of less than 0.1 typically indicate water, rock, and otherwise barren land; values of 0.1 to 0.3 are associated with shrubs and grassland; 0.3 to 0.5 corresponds to moderate vegetation; and values of more than 0.5 correspond to dense vegetation such as forests or mature crops. These numbers, though, vary by place and ecology. Different plant types emit different NDVI patterns. Because of this, an area might show lower NDVI values even while boasting lots of vegetation. In addition, NDVI does not separate plant density and plant health, nor does it account for the spatial arrangement of plant matter within an areal unit.
+
+Because this map shows an average NDVI (whether an average of all twelve months or the hottest three), it does not show seasonality. An area may feature high vegetation density and health during one season of the year, and low vegetation during the rest of the year. In the year-round average, these high vegetation seasons will be suppressed; in the 3-month average, the high vegetation may be overly prominent or fully excluded.
 
 **Source data citation**
 [NDVI Citation]
