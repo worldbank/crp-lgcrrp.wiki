@@ -455,7 +455,7 @@ European Space Agency. 2020. “Normalized Difference Vegetation Index”. Senti
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Hansen et al., Global Forest Change | --- | --- | [U of Maryland](https://glad.earthengine.app/view/global-forest-change) | NA | 2000-2023 | Global | 1 arcsecond |
+| Hansen et al., Global Forest Change | --- | --- | [U of Maryland](https://glad.earthengine.app/view/global-forest-change) | NA | 2000-2023 | Global | 1 arc second (30 m) |
 
 **What is this?**
 
