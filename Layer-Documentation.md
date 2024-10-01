@@ -417,7 +417,7 @@ _Earth Resources Observation And Science (EROS) Center. 2013. “Collection-2 La
 
 **What is this?**
 
-This map shows the density and health of vegetation, as observed by satellite sensors. Specifically, it shows the normalized difference vegetation index, or NDVI, which uses visible and non-visible light to quantify vegetation on a scale of -1 to 1. Values below 0.1 indicate water, rock, or artifical surfaces, and higher values indicate greater vegetation.
+This map shows the density and health of vegetation, as observed by satellite sensors. Specifically, it shows the normalized difference vegetation index, or NDVI, which uses visible and non-visible light to quantify vegetation on a scale of -1 to 1. Values below 0.1 indicate water, rock, or artificial surfaces, and higher values indicate greater vegetation density and health.
 
 **Why use it?**
 
@@ -451,25 +451,31 @@ European Space Agency. 2020. “Normalized Difference Vegetation Index”. Senti
 
 --------
 
-### Forest
-
---------
-
-### Global Forest Change
+### Forest & Deforestation
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
 |---------|---------|---------|---------|---------|---------|---------|---------|
-| Hansen et al., Global Forest Change | --- | --- | [U of Maryland](https://glad.earthengine.app/view/global-forest-change) | NA | 2000-2021 | Global | 1 arcsecond |
+| Hansen et al., Global Forest Change | --- | --- | [U of Maryland](https://glad.earthengine.app/view/global-forest-change) | NA | 2000-2023 | Global | 1 arcsecond |
 
-**Methodology**
+**What is this?**
 
-Loss of forest areas and wetlands in urban catchments contributes to a reduction in green land cover. As soils are then more likely to be saturated with water, more precipitation runs off, increasing the risk of flash flooding. Halting the loss and degradation of natural systems and promoting their restoration can therefore be critical.
+Due to human activity and natural processes (as well as their combination) forest cover is always changing. Over the period of 2000–2012, 2.3 million square kilometers of forest were lost globally, while 0.8 million were gained, resulting in a net loss of 1.5 million square kilometers. This map shows both which areas are forested, and where there has been forest loss since 2000. Forested areas are 30 meter by 30 meter areas with at least 20% tree cover, as assessed from satellite imagery.
 
-1 arcsecond resolution. Trees are defined as vegetation taller than 5 meters.
+**Why use it?**
 
-**Bullet notes**
+On a global scale, forests are vitally important to the mitigation of anthropogenic climate change by removing CO<sub>2</sub> from the atmosphere. They also have important roles at the local level. Among these effects are local climate, flood and landslide prevention, biodiversity and animal habitat, water and air purification, and resource provision.
 
-- There's some method constraint about years of data differing for forest cover and deforestation. Investigate
+Trees draw water from deep underground and pump it to the surface. This water then evaporates from their leaves in a process called evapotranspiration. The release of water increases humidity and causes local cooling. The added moisture can then form rain clouds which both reflect sun light (increased albedo), causing further cooling, and water other plants in the surrounding area with shallower root systems. Trees roots also reduce the risk of floods and landslides, by slowing run off, strengthening soil, absorbing water, and accelerating evaporation. As it slows the water, it also filters it, making it cleaner for drinking. Above ground, trees also act as filters, catching particulate matter on their surfaces.
+
+To reduce global climate change and local heat, to lessen the risk of flooding and landslides, and to maintain ecological diversity, among other reasons, it is important to prevent the loss of forests. Forests are threatened by both human activity, such as deforestation for reasons of agriculture, urban expansion, and timber, and by natural processes which are often accentuated by human activity, such as wildfire and insect epidemics.
+
+**How is this made?**
+
+For this dataset, areas of vegetation were first detected using red and infrared bands from the Landsat 7 satellite. These vegetated areas were then filtered by height, with vegetation taller than 5 meters classified as tree cover. If a 30 meter by 3- meter pixel has at least 20% tree cover, it is classified as forest. The dataset begins with a base model of forest coverage in the year 2000, and then measures forest loss for 2000–2023 and forest gain for 2000–2012.
+
+**How should I interpret it?**
+
+As with all global remote sensing data, this dataset is not specific to local conditions or ecosystems. It may be more or less accurate with different forest types. [One study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9258877/) has found that this global forest change dataset may overestimate deforestation in the Amazon Basin.
 
 **Source data citation**
 _Hansen, M. C., P. V. Potapov, R. Moore, M. Hancher, S. A. Turubanova, A. Tyukavina, D. Thau, et al. 2013. “High-Resolution Global Maps of 21st-Century Forest Cover Change.” Science 342 (6160): 850–53. https://doi.org/10.1126/science.1244693._
