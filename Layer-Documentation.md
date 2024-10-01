@@ -562,38 +562,6 @@ These maps show the 15-cm flood zones with 1-in-10, 1-in-100 and 1-in-1000 year 
 
 --------
 
-### Sea Level Rise
-
-**Methodology**
-
-In urban settings along coastlines, rising seas often exacerbate flooding, shoreline erosion, and hazards from storms. Higher sea levels mean that storm events, such as tsunamis, can be even more devastating as the baseline sea level is already higher. Climate change has been accelerating a rise in global sea levels, leading to ocean intrusion on land and aggravated coastal flood risk.
-
-SSP2-4.5 and SSP5-8.5 are each projected scenarios of climate change. SSP2-4.5 represents a future of intermediate greenhouse gas emissions, and an estimated 2.7°C increase in global temperatures by the end of the century. SSP5-8.5 represents a future of high greenhouse gas emissions, and an estimated 4.4°C increase in global temperatures. SSP stands for Shared Socio-economic Pathway, and is used by IPCC reports to differentiate possible futures.
-
-**Source data citation**
-
-[Climate Central] This is changing to Fathom
-
---------
-
-### Coastal Erosion
-
-| Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| Long-term Shoreline Changes (1984-2016) | --- | --- | [NA](https://aqua-monitor.appspot.com/?datasets=shoreline) | 2018 | 1984-2016 | Global | 500m |
-
-**Methodology**
-
-Coastal erosion refers to the loss or displacement of land along coastlines, owing to the action of waves, currents, tides, wind, or other forces, including human intervention. Abrupt changes in weather, sea level, salinity, or tides can result in the loss of vegetation that protects against erosive action. Erosion can be slowed by hard and soft infrastructure interventions, though in severe cases, it may require retreat.
-
-Positive change in coastline is accretion, while negative change is erosion.
-
-**Source data citation**
-
-_Luijendijk, Arjen, Gerben Hagenaars, Roshanka Ranasinghe, Fedor Baart, Gennadii Donchyts, and Stefan Aarninkhof. 2018. “The State of the World’s Beaches.” Scientific Reports 8 (1): 6641. https://doi.org/10.1038/s41598-018-24630-6._
-
---------
-
 ### Elevation
 
 | Dataset |  Measurement | Units | Source | Release Year | Years of Data | Coverage | Resolution |
@@ -853,18 +821,6 @@ _“OpenStreetMap.” n.d. OpenStreetMap. https://www.openstreetmap.org/._
 
 --------
 
-### Burnable
-
-**Methodology**
-This layer visualizes the burnability factor of each land cover classification, based on assigning a binned weighting factor to represent burnability of each land classification. As per Four Twenty Seven’s research and Gannon and Steinberg’s (2021) research, global trends in historical wildfire  intensity and occurrence of wildfire in each land cover classification is converted into a single burnability factor. 
-
-footnote: © ESA Land Cover CCI 2020/ Gannon et.al 2021
-
-**Source data citation**
-[???]
-
---------
-
 ### Drought
 
 **Methodology**
@@ -876,17 +832,6 @@ NDMI measures soil moisture from a range of -1 to 1. Negative values indicates w
 The stresses introduced by low soil moisture are borne by agricultural crops and biodiversity. Increased depletion of soil moisture also leads to a  higher risk of wildfire.
 
 footnote: © ESA Land Cover CCI 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium / Gannon et al 2021
-
-**Source data citation**
-[???]
-
---------
-
-### Burnt Area
-
-**Methodology**
-
-Map data from Zorn & Koks, 2019. ???
 
 **Source data citation**
 [???]
