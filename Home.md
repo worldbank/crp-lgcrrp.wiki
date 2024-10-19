@@ -1024,5 +1024,5 @@ When it comes to precipitation impacts, the extreme events often cause much more
 ### Footnotes
 
 <ol>
-<li id="fn-vegetation-pollution">https://www.sciencedirect.com/science/article/pii/S0048969721036779 <a href="#fnref-vegetation-pollution" class='footnoteBackLink'  title="Jump back to footnote in the text.">&#x21A9;&#xFE0E;</a></li>
+<li><a id="fn-vegetation-pollution"></a>https://www.sciencedirect.com/science/article/pii/S0048969721036779 <a href="#fnref-vegetation-pollution" class='footnoteBackLink'  title="Jump back to footnote in the text.">&#x21A9;&#xFE0E;</a></li>
 </ol>
